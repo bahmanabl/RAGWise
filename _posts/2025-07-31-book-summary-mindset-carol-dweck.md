@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/9nwUfxnr4LQ/mqdefault.jpg
 youtube: https://www.youtube.com/embed/9nwUfxnr4LQ
 description: "Mindset by Carol Dweck reveals how adopting a growth mindset leads to personal success, resilience, and lifelong learning."
 keywords: "Mindset summary, Carol Dweck, growth mindset, fixed mindset, personal development, psychology of success, learning and resilience, book summary"
+amazon: "https://amzn.to/3e4Mo14"
+infographic_form_id: "10293600"
+infographic_form_uid: "9f54f5874f"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
