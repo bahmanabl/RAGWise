@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/el48v72Xs9E/mqdefault.jpg
 youtube: https://www.youtube.com/embed/el48v72Xs9E
 description: "The Five Love Languages book summary reveals how understanding your partner’s emotional language can build deeper, lasting relationships."
 keywords: "Five Love Languages summary, Gary Chapman, relationship advice, love languages, emotional connection, lasting relationships, book summary, communication in love"
+amazon: "https://amzn.to/37AAauT"
+infographic_form_id: "10293557"
+infographic_form_uid: "62110b149d"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
