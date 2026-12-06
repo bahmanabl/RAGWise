@@ -221,6 +221,10 @@
     status.hidden = false;
     status.textContent = "Finding an answer...";
 
+    const slowTimer = setTimeout(() => {
+      status.textContent = "Still working... This is taking a little longer than usual.";
+    }, 10000);
+
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 150000);
 
@@ -257,6 +261,7 @@
           ? "Could not connect to the reading assistant. Please try again."
           : error.message;
     } finally {
+      clearTimeout(slowTimer);
       clearTimeout(timeout);
       button.disabled = false;
     }
