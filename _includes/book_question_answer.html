@@ -1,0 +1,265 @@
+<style>
+  #book-question-answer {
+    box-sizing: border-box;
+    max-width: 760px;
+    margin: 20px auto 0;
+    padding: 22px 26px;
+    border: 1px solid #dce7dc;
+    border-radius: 16px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,.04);
+    color: #111;
+    line-height: 1.5;
+  }
+
+  .content-container #book-question-answer h2 {
+    margin: 0 0 8px;
+    font-size: 1.65rem;
+    text-align: center;
+  }
+
+  #book-question-answer label {
+    display: block;
+    margin: 0 0 10px;
+    text-align: center;
+    color: #555;
+    font-size: 1rem;
+  }
+
+  #book-question-answer textarea {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 50px;
+    max-height: 180px;
+    padding: 12px;
+    border: 1px solid #d6dcd6;
+    border-radius: 8px;
+    background: #f8f9f8;
+    font: inherit;
+    font-size: 1rem;
+    line-height: 1.5;
+    resize: none;
+    overflow-y: hidden;
+  }
+
+  #book-question-answer textarea::placeholder {
+    color: #999999;
+    opacity: 1;
+  }
+
+  #book-question-answer textarea:focus-visible,
+  #book-question-answer button:focus-visible,
+  #book-question-answer a:focus-visible {
+    outline: 2px solid #0000FF;
+    outline-offset: 3px;
+  }
+
+  #book-question-answer button {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 11px;
+    border: 0;
+    border-radius: 8px;
+    background: #15803d;
+    color: #fff;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  #book-question-answer button:hover {
+    background: #166534;
+  }
+
+  #book-question-answer button:disabled {
+    opacity: .65;
+    cursor: wait;
+  }
+
+  .content-container #book-question-answer p {
+    margin: 0;
+  }
+
+  .content-container #book-question-answer #bqa-status {
+    margin-top: 12px;
+    font-size: .95rem;
+  }
+
+  #book-question-answer #bqa-answer {
+    margin-top: 18px;
+    border-top: 1px solid #e3e7e3;
+    padding-top: 16px;
+    font-size: 1rem;
+    line-height: 1.65;
+    overflow-wrap: anywhere;
+  }
+
+  .content-container #book-question-answer #bqa-answer h3 {
+    margin: 0 0 8px;
+    font-size: 1.15rem;
+  }
+
+  #book-question-answer #bqa-answer-text {
+    white-space: pre-wrap;
+  }
+
+  #book-question-answer [hidden] {
+    display: none !important;
+  }
+
+  @media (max-width: 600px) {
+    #book-question-answer {
+      padding: 16px;
+    }
+  }
+</style>
+
+<section id="book-question-answer" aria-labelledby="bqa-title">
+  <h2 id="bqa-title">Ask about this book</h2>
+
+  <form id="bqa-form">
+    <label for="bqa-question">What would you like to know?</label>
+
+    <textarea
+      id="bqa-question"
+      rows="1"
+      maxlength="1000"
+      placeholder="Ask a question..."
+      required
+    ></textarea>
+
+    <button id="bqa-button" type="submit">Ask</button>
+  </form>
+
+  <p id="bqa-status" role="status" hidden></p>
+
+  <div id="bqa-answer" aria-live="polite" hidden>
+    <h3>Answer</h3>
+    <p id="bqa-answer-text"></p>
+  </div>
+</section>
+
+<script>
+(() => {
+  const API_URL = "https://ragwise-book-finder.onrender.com/ask";
+
+  const get = id => document.getElementById(id);
+  const form = get("bqa-form");
+  const button = get("bqa-button");
+  const status = get("bqa-status");
+  const answer = get("bqa-answer");
+  const answerText = get("bqa-answer-text");
+  const questionInput = get("bqa-question");
+
+  // Automatically expand and shrink the text box.
+  function resizeQuestion() {
+    questionInput.style.height = "auto";
+    questionInput.style.overflowY = "hidden";
+
+    const borderHeight =
+      questionInput.offsetHeight - questionInput.clientHeight;
+
+    questionInput.style.height =
+      (questionInput.scrollHeight + borderHeight) + "px";
+
+    questionInput.style.overflowY =
+      questionInput.scrollHeight > questionInput.clientHeight
+        ? "auto"
+        : "hidden";
+  }
+
+  questionInput.addEventListener("input", resizeQuestion);
+  window.addEventListener("resize", resizeQuestion);
+  window.addEventListener("pageshow", resizeQuestion);
+  resizeQuestion();
+
+  // Enter submits; Shift + Enter creates a new line.
+  questionInput.addEventListener("keydown", event => {
+    if (event.key === "Enter" && !event.shiftKey && !event.isComposing) {
+      event.preventDefault();
+
+      if (!button.disabled) {
+        form.requestSubmit();
+      }
+    }
+  });
+
+  form.addEventListener("submit", async event => {
+    event.preventDefault();
+
+    if (button.disabled) return;
+
+    const question = questionInput.value.trim();
+    if (!question) {
+      status.textContent = "Please enter a question about this book.";
+      status.hidden = false;
+      questionInput.focus();
+      return;
+    }
+
+    // Read only the current post, not the navigation or AI interface.
+    const title = get("book-summary-title")?.innerText.trim() || "";
+    const summary = get("book-summary-content")?.innerText.trim() || "";
+
+    if (!title || !summary) {
+      status.textContent = "Could not read this book summary. Please refresh the page.";
+      status.hidden = false;
+      return;
+    }
+
+    if (title.length > 500 || summary.length > 30000) {
+      status.textContent = "This summary is too long for the reading assistant.";
+      status.hidden = false;
+      return;
+    }
+
+    button.disabled = true;
+    answer.hidden = true;
+    status.hidden = false;
+    status.textContent = "Finding an answer...";
+
+    const controller = new AbortController();
+    const timeout = setTimeout(() => controller.abort(), 150000);
+
+    try {
+      const response = await fetch(API_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ title, summary, question }),
+        signal: controller.signal
+      });
+
+      if (!response.ok) {
+        let message = "Could not answer right now. Please try again.";
+        try {
+          const error = await response.json();
+          if (typeof error.detail === "string") message = error.detail;
+        } catch (_) {}
+        throw new Error(message);
+      }
+
+      const data = await response.json();
+      if (typeof data.answer !== "string" || !data.answer.trim()) {
+        throw new Error("No answer was received. Please try again.");
+      }
+
+      // Display AI output as plain text, never executable HTML.
+      answerText.textContent = data.answer;
+      answer.hidden = false;
+      status.hidden = true;
+
+    } catch (error) {
+      status.textContent =
+        error.name === "AbortError" || error instanceof TypeError
+          ? "Could not connect to the reading assistant. Please try again."
+          : error.message;
+    } finally {
+      clearTimeout(timeout);
+      button.disabled = false;
+    }
+  });
+})();
+</script>
