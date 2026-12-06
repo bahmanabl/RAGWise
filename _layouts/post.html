@@ -7,11 +7,11 @@ This layout inherits all HTML from `default.html`.
 We just override the `{{ content }}` block with a title + styled wrapper.
 {% endcomment %}
 
-<h1 style="text-align: center; font-size: 2em; margin-bottom: 1em;">
+<h1 id="book-summary-title" style="text-align: center; font-size: 2em; margin-bottom: 1em;">
   {{ page.title }}
 </h1>
 
-<div style="
+<div id="book-summary-content" style="
   background-color: white;
   padding: 20px;
   border-radius: 16px;
@@ -22,3 +22,5 @@ We just override the `{{ content }}` block with a title + styled wrapper.
 ">
   {{ content }}
 </div>
+
+{% include book_question_answer.html %}
