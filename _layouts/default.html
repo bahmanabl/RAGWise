@@ -46,7 +46,7 @@
       <nav class="nav-links">
         <a href="{{ '/' | relative_url }}">Home</a>
         <a href="{{ '/about/' | relative_url }}">About</a>
-        <a href="https://summary.readandgrowwise.com/" target="_blank">Subscribe</a>
+        <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
       </nav>
     </div>
   </header>
@@ -65,7 +65,7 @@
     <nav class="footer-links" aria-label="Footer navigation">
       <a href="{{ '/about/' | relative_url }}">About</a>
       <a href="https://www.youtube.com/@RAGWise" target="_blank" rel="noopener noreferrer">YouTube</a>
-      <a href="https://summary.readandgrowwise.com/" target="_blank" rel="noopener noreferrer">Subscribe</a>
+      <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
     </nav>
     <p class="footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.title }}</p>
   </footer>
