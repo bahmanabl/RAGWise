@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/DEfpIKTw3HE/mqdefault.jpg
 youtube: https://www.youtube.com/embed/DEfpIKTw3HE
 description: "Magnificent Obsession book summary exploring the powerful secret of selfless giving and how it leads to personal success and fulfillment."
 keywords: "Magnificent Obsession summary, Lloyd Douglas, book summary, personal development, selfless giving, secret to success, purpose novel, service and fulfillment"
+amazon: "https://amzn.to/2XhqT7T"
+infographic_form_id: "10293576"
+infographic_form_uid: "4f8de917dc"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
