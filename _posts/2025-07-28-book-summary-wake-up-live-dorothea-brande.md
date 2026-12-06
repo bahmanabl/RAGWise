@@ -8,6 +8,8 @@ youtube: https://www.youtube.com/embed/CoBlvR3fDaM
 description: "Wake Up and Live by Dorothea Brande teaches how to overcome fear and unlock your full potential by acting as if failure is impossible."
 keywords: "Wake Up and Live summary, Dorothea Brande, act as if it were impossible to fail, personal development, success mindset" 
 amazon: "https://link.amazon/B0g3Haz4P"
+infographic_form_id: "10292612"
+infographic_form_uid: "2167c3ffd5"
 ---
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
   <div style="aspect-ratio: 16 / 9; width: 95%; max-width: 700px; position: relative;">
