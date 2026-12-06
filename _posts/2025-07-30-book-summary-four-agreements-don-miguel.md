@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/CMMgfo-exZ4/mqdefault.jpg
 youtube: https://www.youtube.com/embed/CMMgfo-exZ4
 description: "The Four Agreements by Don Miguel Ruiz shares ancient Toltec wisdom to break limiting beliefs and live with freedom, love, and authenticity."
 keywords: "The Four Agreements summary, Don Miguel Ruiz, Toltec wisdom, personal growth, self-limiting beliefs, be impeccable with your word, spiritual development, book summary"
+amazon: "https://amzn.to/3acSl9x"
+infographic_form_id: "10293530"
+infographic_form_uid: "1eb0a9b69e"
 ---
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
   <div style="aspect-ratio: 16 / 9; width: 95%; max-width: 700px; position: relative;">
@@ -50,10 +53,3 @@ If you liked what I put in this short animated summary, I strongly recommend rea
 
 
 
-
-
-
-
-
-
-</div>
