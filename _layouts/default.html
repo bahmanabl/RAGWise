@@ -59,6 +59,17 @@
     </div>
   </main>
 
+  <footer class="site-footer">
+    <p class="footer-title">{{ site.title }}</p>
+    <p class="footer-tagline">Read and Grow Wise</p>
+    <nav class="footer-links" aria-label="Footer navigation">
+      <a href="{{ '/about/' | relative_url }}">About</a>
+      <a href="https://www.youtube.com/@RAGWise" target="_blank" rel="noopener noreferrer">YouTube</a>
+      <a href="https://summary.readandgrowwise.com/" target="_blank" rel="noopener noreferrer">Subscribe</a>
+    </nav>
+    <p class="footer-copyright">&copy; {{ site.time | date: '%Y' }} {{ site.title }}</p>
+  </footer>
+
   <!-- Wake up the AI book finder backend -->
   <script>
     fetch("https://ragwise-book-finder.onrender.com/", {
