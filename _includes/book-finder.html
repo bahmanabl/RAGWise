@@ -30,14 +30,17 @@
     display: block;
     box-sizing: border-box;
     width: 100%;
-    min-height: 82px;
+    min-height: 50px;
+    max-height: 180px;
     padding: 12px;
     border: 1px solid #d6dcd6;
     border-radius: 8px;
     background: #f8f9f8;
     font: inherit;
     font-size: 1rem;
-    resize: vertical;
+    line-height: 1.5;
+    resize: none;
+    overflow-y: hidden;
   }
 
   #book-finder textarea::placeholder {
@@ -172,7 +175,7 @@
 
     <textarea
       id="bf-question"
-      rows="2"
+      rows="1"
       maxlength="1000"
       placeholder="Tell me what you're looking for..."
       required
@@ -203,18 +206,52 @@
   const status = get("bf-status");
   const results = get("bf-results");
   const cards = get("bf-books");
+  const questionInput = get("bf-question");
+
+  // Automatically expand and shrink the text box.
+  function resizeQuestion() {
+    questionInput.style.height = "auto";
+    questionInput.style.overflowY = "hidden";
+
+    const borderHeight =
+      questionInput.offsetHeight - questionInput.clientHeight;
+
+    questionInput.style.height =
+      (questionInput.scrollHeight + borderHeight) + "px";
+
+    questionInput.style.overflowY =
+      questionInput.scrollHeight > questionInput.clientHeight
+        ? "auto"
+        : "hidden";
+  }
+
+  questionInput.addEventListener("input", resizeQuestion);
+  window.addEventListener("resize", resizeQuestion);
+  window.addEventListener("pageshow", resizeQuestion);
+  resizeQuestion();
+
+  // Enter submits; Shift + Enter creates a new line.
+  questionInput.addEventListener("keydown", event => {
+    if (event.key === "Enter" && !event.shiftKey && !event.isComposing) {
+      event.preventDefault();
+
+      if (!button.disabled) {
+        form.requestSubmit();
+      }
+    }
+  });
 
   form.addEventListener("submit", async event => {
     event.preventDefault();
 
     if (button.disabled) return;
 
-    const question = get("bf-question").value.trim();
+    const question = questionInput.value.trim();
 
     if (!question) {
       status.textContent = "Please tell us what's on your mind.";
       status.hidden = false;
-      get("bf-question").focus();
+      questionInput.focus();
       return;
     }
 
