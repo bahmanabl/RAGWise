@@ -11,11 +11,13 @@
     color: #111;
     line-height: 1.5;
   }
+
   .content-container #book-finder h2 {
     margin: 0 0 8px;
     font-size: 1.65rem;
     text-align: center;
   }
+
   #book-finder label {
     display: block;
     margin: 0 0 10px;
@@ -23,6 +25,7 @@
     color: #555;
     font-size: 1rem;
   }
+
   #book-finder textarea {
     display: block;
     box-sizing: border-box;
@@ -36,12 +39,19 @@
     font-size: 1rem;
     resize: vertical;
   }
+
+  #book-finder textarea::placeholder {
+    color: #999999;
+    opacity: 1;
+  }
+
   #book-finder textarea:focus-visible,
   #book-finder button:focus-visible,
   #book-finder a:focus-visible {
     outline: 2px solid #15803d;
     outline-offset: 3px;
   }
+
   #book-finder button {
     display: block;
     width: 100%;
@@ -56,20 +66,40 @@
     font-weight: 600;
     cursor: pointer;
   }
-  #book-finder button:hover { background: #166534; }
-  #book-finder button:disabled { opacity: .65; cursor: wait; }
-  #book-finder .bf-privacy {
-    display: block;
-    margin-top: 7px;
-    text-align: center;
-    color: #666;
-    font-size: .75rem;
+
+  #book-finder button:hover {
+    background: #166534;
   }
-  .content-container #book-finder p { margin: 0; }
-  .content-container #book-finder #bf-status { margin-top: 12px; font-size: .95rem; }
-  #book-finder #bf-results { margin-top: 18px; border-top: 1px solid #e3e7e3; padding-top: 16px; }
-  #book-finder [hidden] { display: none !important; }
-  .content-container #book-finder h3 { margin: 14px 0 10px; font-size: 1.15rem; }
+
+  #book-finder button:disabled {
+    opacity: .65;
+    cursor: wait;
+  }
+
+  .content-container #book-finder p {
+    margin: 0;
+  }
+
+  .content-container #book-finder #bf-status {
+    margin-top: 12px;
+    font-size: .95rem;
+  }
+
+  #book-finder #bf-results {
+    margin-top: 18px;
+    border-top: 1px solid #e3e7e3;
+    padding-top: 16px;
+  }
+
+  #book-finder [hidden] {
+    display: none !important;
+  }
+
+  .content-container #book-finder h3 {
+    margin: 14px 0 10px;
+    font-size: 1.15rem;
+  }
+
   #book-finder .bf-card {
     display: flex;
     align-items: flex-start;
@@ -79,30 +109,82 @@
     padding: 12px;
     margin-top: 10px;
   }
-  #book-finder .bf-card img { width: 28%; max-width: 190px; height: auto; border-radius: 6px; }
-  #book-finder .bf-card div { flex: 1; min-width: 0; }
-  #book-finder .bf-card strong { display: block; font-size: 1rem; }
-  .content-container #book-finder .bf-card p { margin: 7px 0; font-size: .95rem; color: #444; }
-  #book-finder .bf-card a { color: #166534; font-size: .95rem; font-weight: 600; }
-  #book-finder .bf-card a:hover { text-decoration: underline; }
-  .content-container #book-finder #bf-closing { margin-top: 12px; }
+
+  #book-finder .bf-card img {
+    width: 28%;
+    max-width: 190px;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  #book-finder .bf-card div {
+    flex: 1;
+    min-width: 0;
+  }
+
+  #book-finder .bf-card strong {
+    display: block;
+    font-size: 1rem;
+  }
+
+  .content-container #book-finder .bf-card p {
+    margin: 7px 0;
+    font-size: .95rem;
+    color: #444;
+  }
+
+  #book-finder .bf-card a {
+    color: #166534;
+    font-size: .95rem;
+    font-weight: 600;
+  }
+
+  #book-finder .bf-card a:hover {
+    text-decoration: underline;
+  }
+
+  .content-container #book-finder #bf-closing {
+    margin-top: 12px;
+  }
+
   @media (max-width: 600px) {
-    #book-finder { padding: 16px; }
-    #book-finder .bf-card { flex-direction: column; gap: 10px; }
-    #book-finder .bf-card img { width: 100%; max-width: 240px; }
+    #book-finder {
+      padding: 16px;
+    }
+
+    #book-finder .bf-card {
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    #book-finder .bf-card img {
+      width: 100%;
+      max-width: 240px;
+    }
   }
 </style>
 
 <section id="book-finder" aria-labelledby="bf-title">
   <h2 id="bf-title">Find your next book</h2>
+
   <form id="bf-form">
     <label for="bf-question">What's on your mind?</label>
-    <textarea id="bf-question" rows="2" maxlength="1000" required
-      placeholder="I feel alone, I want to build better habits..."></textarea>
-    <button id="bf-button" type="submit">Suggest books</button>
-    <small class="bf-privacy">Your question is sent to OpenAI. Avoid sharing personal details.</small>
+
+    <textarea
+      id="bf-question"
+      rows="2"
+      maxlength="1000"
+      placeholder="Tell me what you're looking for..."
+      required
+    ></textarea>
+
+    <button id="bf-button" type="submit">
+      Suggest books
+    </button>
   </form>
+
   <p id="bf-status" role="status" hidden></p>
+
   <div id="bf-results" aria-live="polite" hidden>
     <p id="bf-intro"></p>
     <h3 id="bf-results-title" hidden>Recommended for you</h3>
@@ -113,8 +195,8 @@
 
 <script>
 (() => {
-  // Replace this URL with your actual Render service URL plus /recommend.
   const API_URL = "https://ragwise-book-finder.onrender.com/recommend";
+
   const get = id => document.getElementById(id);
   const form = get("bf-form");
   const button = get("bf-button");
@@ -124,8 +206,11 @@
 
   form.addEventListener("submit", async event => {
     event.preventDefault();
+
     if (button.disabled) return;
+
     const question = get("bf-question").value.trim();
+
     if (!question) {
       status.textContent = "Please tell us what's on your mind.";
       status.hidden = false;
@@ -137,63 +222,90 @@
     results.hidden = true;
     status.hidden = false;
     status.textContent = "Finding books for you...";
+
     const controller = new AbortController();
     const timeout = setTimeout(() => controller.abort(), 150000);
+
     try {
       const response = await fetch(API_URL, {
         method: "POST",
-        headers: {"Content-Type": "application/json"},
+        headers: {
+          "Content-Type": "application/json"
+        },
         body: JSON.stringify({question}),
         signal: controller.signal
       });
+
       if (!response.ok) {
         let message = "Could not find books right now. Please try again.";
+
         try {
           const error = await response.json();
-          if (typeof error.detail === "string") message = error.detail;
+
+          if (typeof error.detail === "string") {
+            message = error.detail;
+          }
         } catch (_) {}
+
         throw new Error(message);
       }
+
       const data = await response.json();
+
       get("bf-intro").textContent = data.introduction || "";
       cards.replaceChildren();
 
-      // All AI-generated text is inserted as text, not HTML.
       for (const book of data.recommendations || []) {
         const card = document.createElement("article");
         card.className = "bf-card";
+
         if (book.image && /^https:\/\//i.test(book.image)) {
           const image = document.createElement("img");
+
           image.src = book.image;
           image.alt = "Thumbnail for " + book.title;
           image.loading = "lazy";
+
           image.addEventListener("error", () => image.remove());
+
           card.append(image);
         }
+
         const content = document.createElement("div");
         const title = document.createElement("strong");
-        title.textContent = book.title;
         const reason = document.createElement("p");
+
+        title.textContent = book.title;
         reason.textContent = book.reason;
+
         content.append(title, reason);
+
         if (book.url && /^https:\/\/(www\.)?readandgrowwise\.com\//i.test(book.url)) {
           const link = document.createElement("a");
+
           link.href = book.url;
           link.textContent = "Read summary →";
+
           content.append(link);
         }
+
         card.append(content);
         cards.append(card);
       }
+
       get("bf-results-title").hidden = !cards.childElementCount;
       get("bf-closing").textContent = data.closing || "";
       get("bf-closing").hidden = !data.closing;
+
       results.hidden = false;
       status.hidden = true;
+
     } catch (error) {
-      status.textContent = error.name === "AbortError" || error instanceof TypeError
-        ? "Could not connect to the book finder. Please try again."
-        : error.message;
+      status.textContent =
+        error.name === "AbortError" || error instanceof TypeError
+          ? "Could not connect to the book finder. Please try again."
+          : error.message;
+
     } finally {
       clearTimeout(timeout);
       button.disabled = false;
