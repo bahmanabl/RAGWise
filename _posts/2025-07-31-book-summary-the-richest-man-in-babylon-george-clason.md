@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/5NWoMf7WNfE/mqdefault.jpg
 youtube: https://www.youtube.com/embed/5NWoMf7WNfE
 description: "The Richest Man in Babylon by George Clason offers timeless financial wisdom on saving, investing, and building lasting wealth."
 keywords: "The Richest Man in Babylon summary, George Clason, personal finance, pay yourself first, financial independence, wealth building, saving money, investing, book summary"
+amazon: "https://link.amazon/B045JIDyH"
+infographic_form_id: "10293650"
+infographic_form_uid: "4f92fabfe2"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
