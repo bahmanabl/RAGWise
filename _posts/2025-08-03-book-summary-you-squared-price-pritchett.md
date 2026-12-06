@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/MZv_TUcLCAI/mqdefault.jpg
 youtube: https://www.youtube.com/embed/MZv_TUcLCAI
 description: "You² by Price Pritchett shows how to achieve exponential success through bold, unconventional action—not hard work. Learn the mindset for quantum leaps in this quick book summary."
 keywords: "You Squared, Price Pritchett, You Squared summary, quantum leap success, exponential growth mindset, unconventional thinking, personal transformation, breakthrough strategy"
+infographic_book: "You Squared"
+infographic_form_id: "10292406"
+infographic_form_uid: "b7ab224fb4"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -70,11 +73,6 @@ You Squared is a powerful guide to making quantum leaps in your life. By thinkin
 
 
 <br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/you2" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    Infographic Summary
-  </a>
-</p>
 <p style="text-align: center;">
   <a href="https://amzn.to/4ojf775" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
     This book on Amazon
