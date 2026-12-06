@@ -70,3 +70,7 @@ Think of it like jumping into a cold pool. You can dip your toe in, but that’s
 You Squared is a powerful guide to making quantum leaps in your life. By thinking unconventionally and taking bold actions, you can achieve exponential growth. Remember, it’s not about trying harder; it’s about trying differently. Step out of your comfort zone, embrace the chaos, and watch as your personal effectiveness multiplies in ways you never imagined.
 
 
+
+
+
+
