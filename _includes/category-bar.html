@@ -1,24 +1,8 @@
 <!-- Category Bar Wrapper -->
-<div style="
-  background-color: white;
-  padding: 20px;
-  border-radius: 40px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  margin: -10px auto 20px auto;
-  width: 100%;
-  box-sizing: border-box;
-">
+<div class="category-bar-wrapper">
 
   <!-- CATEGORY NAVIGATION BAR -->
-  <nav class="category-bar" style="
-    display: flex;
-    flex-wrap: wrap;
-    gap: 20px;
-    justify-content: center;
-    margin-bottom: 0;
-    background: none;
-    padding: 0;
-  ">
+  <nav class="category-bar" aria-label="Book categories">
     <a href="/personal-development/" {% if page.url == "/personal-development/" %}class="active"{% endif %}>Personal Development</a>
     <a href="/money/" {% if page.url == "/money/" %}class="active"{% endif %}>Money</a>
     <a href="/relationships/" {% if page.url == "/relationships/" %}class="active"{% endif %}>Relationships</a>
