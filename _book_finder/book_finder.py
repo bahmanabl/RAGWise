@@ -14,7 +14,7 @@ from pydantic import BaseModel, Field
 
 SITE = "https://www.readandgrowwise.com/"
 MODEL = os.getenv("OPENAI_MODEL", "gpt-5.6-luna")
-MAX_CALLS_PER_HOUR = 20
+MAX_CALLS_PER_HOUR = 500
 
 app = FastAPI(title="RAGWise Book Finder")
 app.add_middleware(
