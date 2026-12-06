@@ -1,7 +1,9 @@
 ---
 layout: default
-title: About
+title: "About Bahman Abolhassani"
 permalink: /about/
+description: "Meet Bahman Abolhassani (بهمن ابوالحسنی), creator of RAGWise (Read and Grow Wise), sharing free book summaries and lessons in personal development."
+image: "https://www.readandgrowwise.com/assets/bahman.png"
 ---
 <div style="
   background-color: white;
@@ -33,3 +35,19 @@ There's always something to improve in life, and I invite you to join me on this
 <div style="height: 20px;"></div>
 
 </div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://www.readandgrowwise.com/about/",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://www.readandgrowwise.com/about/#bahman",
+    "name": "Bahman Abolhassani",
+    "url": "https://www.readandgrowwise.com/about/",
+    "image": "https://www.readandgrowwise.com/assets/bahman.png",
+    "sameAs": ["https://www.linkedin.com/in/bahmanabolhassani/"]
+  }
+}
+</script>
