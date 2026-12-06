@@ -2,7 +2,7 @@
 layout: default
 title: "About Bahman Abolhassani"
 permalink: /about/
-description: "Bahman Abolhassani (بهمن ابوالحسنی) — creator of RAGWise, sharing ideas and lessons from books on personal growth, success, and lifelong learning."
+description: "Bahman Abolhassani (بهمن ابوالحسنی) — creator of RAGWise, sharing ideas and lessons from books on personal growth, success, and lifelong learning. (Virginia, Ohio, USA)"
 image: "https://www.readandgrowwise.com/assets/bahman.png"
 ---
 <div style="
