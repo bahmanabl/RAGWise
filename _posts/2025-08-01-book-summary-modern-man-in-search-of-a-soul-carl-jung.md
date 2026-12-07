@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/Yfv-sGyw7ec/mqdefault.jpg
 youtube: https://www.youtube.com/embed/Yfv-sGyw7ec
 description: "Carl Jung’s 'Modern Man in Search of a Soul' explores the spiritual crisis of modernity, the balance between conscious and unconscious, and the psychological depth needed for a meaningful life."
 keywords: "Modern Man in Search of a Soul, Carl Jung, Modern Man in Search of a Soul summary, Jungian psychology, spiritual crisis, collective unconscious, meaning of life, Carl Jung book summary"
+amazon: "https://amzn.to/3CIlxVz"
+infographic_form_id: "10298561"
+infographic_form_uid: "f8f37820d0"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
