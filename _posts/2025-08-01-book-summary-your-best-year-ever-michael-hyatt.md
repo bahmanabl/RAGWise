@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/gomxZSrLZGA/mqdefault.jpg
 youtube: https://www.youtube.com/embed/gomxZSrLZGA
 description: "Achieve your goals with Michael Hyatt’s 5-step formula from 'Your Best Year Ever'. Learn how to believe in your potential, reflect on the past, set SMARTER goals, find your inner motivation, and take action."
 keywords: "Your Best Year Ever summary, Michael Hyatt goal setting, SMARTER goals, personal growth strategies, how to achieve goals, self-improvement steps, 5-step goal system"
+amazon: "https://amzn.to/45GllUJ"
+infographic_form_id: "10299141"
+infographic_form_uid: "540d2641bc"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
