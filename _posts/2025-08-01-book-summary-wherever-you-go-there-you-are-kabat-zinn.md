@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/ZaaPdUzaT4Y/mqdefault.jpg
 youtube: https://www.youtube.com/embed/ZaaPdUzaT4Y
 description: "Wherever You Go, There You Are by Jon Kabat-Zinn teaches how to bring mindfulness into everyday life. Learn practical lessons on meditation, present moment awareness, and living with intention from this life-changing book."
 keywords: "Wherever You Go There You Are summary, Jon Kabat-Zinn book summary, mindfulness book summary, beginner meditation guide, how to live in the present moment, mindful breathing, walking meditation"
+amazon: "https://amzn.to/3dLWUNg"
+infographic_form_id: "10299133"
+infographic_form_uid: "c8719577ae"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
