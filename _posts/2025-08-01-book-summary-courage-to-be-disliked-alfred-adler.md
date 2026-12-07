@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/dCWBR8dkDRA/mqdefault.jpg
 youtube: https://www.youtube.com/embed/dCWBR8dkDRA
 description: "The Courage to Be Disliked explores Adlerian psychology and how it empowers you to live freely, break free from past trauma, and build healthier, equal relationships. Learn how to simplify life and develop the courage to be your true self."
 keywords: "Courage to Be Disliked summary, Adlerian psychology, Alfred Adler book, how to be happy, overcome past trauma, build healthy relationships, self-help books"
+amazon: "https://amzn.to/3a3x3xX"
+infographic_form_id: "10297135"
+infographic_form_uid: "d9b5ee6e06"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
