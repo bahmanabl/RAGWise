@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/Qi73wKIT8QA/mqdefault.jpg
 youtube: https://www.youtube.com/embed/Qi73wKIT8QA
 description: "Learn how attachment styles impact your love life with key insights from 'Attached' by Amir Levine."
 keywords: "Attached summary, attachment styles, Amir Levine book, relationship advice, secure anxious avoidant"
+amazon: "https://amzn.to/3CDI9rA"
+infographic_form_id: "10299205"
+infographic_form_uid: "19dfca13bf"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -80,15 +83,3 @@ But if you use the knowledge of the attachment theory to learn your own attachme
 
 So make sure to identify your attachment style and use that knowledge to help you better understand yourself and navigate through your dating.  Hopefully, this will be another tool for you to create a happy and lasting relationship. Because we all know that life is so much better when you are in a happy relationship. So, I wish that for you. Good luck.
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/attached" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3CDI9rA" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
