@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/n1GAynglX7E/mqdefault.jpg
 youtube: https://www.youtube.com/embed/n1GAynglX7E
 description: "The Laws of Human Nature by Robert Greene explores 18 timeless principles of psychology and behavior, using powerful historical examples to reveal the hidden forces driving human decisions."
 keywords: "Laws of Human Nature summary, Robert Greene, human psychology, understanding people, behavioral laws, book summary, self-awareness, emotional intelligence, historical lessons"
+amazon: "https://amzn.to/2GxCcTz"
+infographic_form_id: "10298321"
+infographic_form_uid: "e2162d773c"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
