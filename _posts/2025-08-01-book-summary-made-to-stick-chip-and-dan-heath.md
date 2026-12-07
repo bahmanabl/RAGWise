@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/DakJbYsK9no/mqdefault.jpg
 youtube: https://www.youtube.com/embed/DakJbYsK9no
 description: "Learn how to make ideas unforgettable with the six principles from 'Made to Stick' by Chip and Dan Heath. Discover the power of simplicity, surprise, concreteness, credibility, emotion, and storytelling in communication."
 keywords: "Made to Stick summary, Chip and Dan Heath book, sticky ideas framework, SUCCES model, effective communication strategies, how to make ideas stick, storytelling in persuasion"
+amazon: "https://amzn.to/2OWnKbn"
+infographic_form_id: "10298404"
+infographic_form_uid: "43b0c3656c"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
