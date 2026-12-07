@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/xcjAAan0hr8/mqdefault.jpg
 youtube: https://www.youtube.com/embed/xcjAAan0hr8
 description: "Mastery by George Leonard teaches how to embrace lifelong learning, overcome resistance, and enjoy the process of growth. A guide to becoming great at anything through discipline and commitment."
 keywords: "Mastery summary, George Leonard, personal growth, lifelong learning, discipline, self-improvement, book summary, how to master a skill, resistance to change, mindset"
+amazon: "https://amzn.to/3keWvTX"
+infographic_form_id: "10298425"
+infographic_form_uid: "d5a610a277"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
