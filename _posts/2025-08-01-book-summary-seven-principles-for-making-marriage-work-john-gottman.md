@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/xqy80nR1hug/mqdefault.jpg
 youtube: https://www.youtube.com/embed/xqy80nR1hug
 description: "Discover the 7 key principles from John Gottman’s groundbreaking book to build a lasting, loving marriage. Learn how to deepen friendship, handle conflict, and create shared meaning for a thriving relationship."
 keywords: "John Gottman marriage, 7 principles for making marriage work summary, relationship tips, Gottman book summary, building love maps, solving relationship conflict, relationship advice"
+amazon: "https://amzn.to/3bYmL2t"
+infographic_form_id: "10298768"
+infographic_form_uid: "d15582fdc4"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
