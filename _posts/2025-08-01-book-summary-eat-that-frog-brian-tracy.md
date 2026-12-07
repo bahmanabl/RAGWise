@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/CoFpo7jrGQs/mqdefault.jpg
 youtube: https://www.youtube.com/embed/CoFpo7jrGQs
 description: "Eat That Frog by Brian Tracy teaches powerful strategies to overcome procrastination, boost productivity, and tackle your most important tasks first."
 keywords: "Eat That Frog summary, Brian Tracy, productivity, time management, overcome procrastination, goal setting, 80/20 rule, ABCDE method, book summary"
+amazon: "https://amzn.to/3chjRaU"
+infographic_form_id: "10296768"
+infographic_form_uid: "b51365f10c"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
