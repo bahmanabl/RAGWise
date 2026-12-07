@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/_a-OAzqhd7U/mqdefault.jpg
 youtube: https://www.youtube.com/embed/_a-OAzqhd7U
 description: "Albert Ellis' book on REBT explains how to overcome emotional suffering by challenging irrational beliefs and changing your thought patterns."
 keywords: "Albert Ellis summary, Rational Emotive Behavior Therapy, REBT, emotional suffering, irrational beliefs, self-help psychology, book summary, mindset change"
+amazon: "https://amzn.to/38XyyMJ"
+infographic_form_id: "10297407"
+infographic_form_uid: "e10ebb6f7e"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
