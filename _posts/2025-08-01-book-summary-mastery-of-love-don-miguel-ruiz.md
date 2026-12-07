@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/1c-LPp6gq7U/mqdefault.jpg
 youtube: https://www.youtube.com/embed/1c-LPp6gq7U
 description: "The Mastery of Love by Don Miguel Ruiz explores how self-love and acceptance are the keys to building healthy, meaningful relationships without fear, judgment, or dependency."
 keywords: "The Mastery of Love summary, Don Miguel Ruiz, self-love, emotional healing, spiritual relationships, unconditional love, personal growth, relationship advice, book summary"
+amazon: "https://amzn.to/3g3iWsO"
+infographic_form_id: "10298443"
+infographic_form_uid: "129c2a6ba2"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
