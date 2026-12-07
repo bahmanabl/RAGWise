@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/EVkfzU8tcuo/mqdefault.jpg
 youtube: https://www.youtube.com/embed/EVkfzU8tcuo
 description: "The Compound Effect by Darren Hardy reveals how small, consistent habits lead to massive success over time. Learn four key lessons on tracking, momentum, daily routines, and the ripple effect that can transform your life and help you achieve your goals."
 keywords: "The Compound Effect summary, Darren Hardy book summary, compounding habits, daily routine success, how to track progress, momentum and habits, personal development, small actions big results"
+amazon: "https://amzn.to/3waWjez"
+infographic_form_id: "10297069"
+infographic_form_uid: "043b9f7dc3"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
