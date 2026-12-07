@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/pSJwroP0f4o/mqdefault.jpg
 youtube: https://www.youtube.com/embed/pSJwroP0f4o
 description: "Uncover the mindset that separates the wealthy from the middle class in 'How Rich People Think' by Steve Siebold. Learn key principles on non-linear thinking, value creation, leverage, and financial independence."
 keywords: "How Rich People Think summary, Steve Siebold book summary, rich vs middle class mindset, wealth mindset, get rich strategies, financial independence, money habits of the rich"
+amazon: "https://amzn.to/2OWnKbn"
+infographic_form_id: "10297285"
+infographic_form_uid: "db92525caf"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
