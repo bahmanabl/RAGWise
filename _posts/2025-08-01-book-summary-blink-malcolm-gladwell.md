@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/8MjG9MIAFBw/mqdefault.jpg
 youtube: https://www.youtube.com/embed/8MjG9MIAFBw
 description: "Explore how snap judgments work with Malcolm Gladwell’s 'Blink'—learn when to trust your intuition, how unconscious biases affect decisions, and how to filter information for better judgment."
 keywords: "Blink, Malcolm Gladwell, Blink summary, snap judgments, intuition, unconscious bias, decision making, psychology of intuition, Malcolm Gladwell book summary"
+amazon: "https://amzn.to/3pWDQPr"
+infographic_form_id: "10297021"
+infographic_form_uid: "39e61399f6"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -58,9 +61,4 @@ To reach a good snap judgment, you should consciously shield yourself from poten
  
 So in summary, the key message of the book is that our unconscious mind can make snap judgments in the blink of an eye. In certain situations, these snap judgments are far superior to conscious analysis where sometimes they can lead to bad decisions due to unconscious associations and to overcome this, we must deliberately ignore any information that's not relevant. We often make far more snap judgments than we realize. But now you know when to trust them and when not to. 
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3pWDQPr" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
+
