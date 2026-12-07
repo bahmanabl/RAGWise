@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/y7YGPqN6Sk8/mqdefault.jpg
 youtube: https://www.youtube.com/embed/y7YGPqN6Sk8
 description: "Uncover the secrets of social epidemics with Malcolm Gladwell’s 'The Tipping Point'—learn how small changes, influential people, and sticky ideas can cause massive trends and viral success."
 keywords: "The Tipping Point, Malcolm Gladwell, The Tipping Point summary, viral ideas, social epidemics, law of the few, stickiness factor, power of context, Malcolm Gladwell book summary"
+amazon: "https://amzn.to/3bv4DOX"
+infographic_form_id: "10299056"
+infographic_form_uid: "31f767b373"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -54,9 +57,3 @@ There is a theory called broken windows theory which argues that crime is the in
  
 So to summarize, the book Tipping Point explains how ideas spread like epidemics, it's only epidemics once the tipping point threshold has been crossed, and usually, a few key people are the ones that start the epidemics. Also, an idea has to stick before it can spread. And usually, the smallest change in context will determine whether an epidemic takes off.
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3bv4DOX" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
