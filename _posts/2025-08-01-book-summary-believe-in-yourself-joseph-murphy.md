@@ -37,14 +37,4 @@ Here we've got the baby with the subconscious programming and the conscious mind
 
 Thanks for reading. It's Bahman and I enjoy sharing it with you. If you want a one-page summary of the book, click the link below and I'll be happy to send it to you.
 
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/believeinyourself" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One-Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3e0xNWT" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
+
