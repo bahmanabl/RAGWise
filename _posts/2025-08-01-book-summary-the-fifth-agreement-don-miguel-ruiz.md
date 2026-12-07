@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/zKefmLJQWc0/mqdefault.jpg
 youtube: https://www.youtube.com/embed/zKefmLJQWc0
 description: "The Fifth Agreement by Don Miguel Ruiz teaches five powerful life principles—culminating in 'Be skeptical, but learn to listen'—to help break free from limiting beliefs and live with more awareness."
 keywords: "The Fifth Agreement summary, Don Miguel Ruiz, five agreements, personal growth, be skeptical but learn to listen, self-improvement, book summary, spiritual awareness"
+amazon: "https://amzn.to/2Hk9XrR"
+infographic_form_id: "10298947"
+infographic_form_uid: "09107842eb"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
