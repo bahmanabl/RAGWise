@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/H8Apsl3iy78/mqdefault.jpg
 youtube: https://www.youtube.com/embed/H8Apsl3iy78
 description: "Authentic Happiness by Martin Seligman explains how positive psychology, signature strengths, and intentional actions can boost happiness and well-being for a more fulfilling life."
 keywords: "Authentic Happiness summary, Martin Seligman, positive psychology, happiness equation, signature strengths, psychology of well-being, increase happiness, book summary"
+amazon: "https://amzn.to/3gFJgKL"
+infographic_form_id: "10296963"
+infographic_form_uid: "0d19b78f78"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
