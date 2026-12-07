@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/dSggn0WzafE/mqdefault.jpg
 youtube: https://www.youtube.com/embed/dSggn0WzafE
 description: "Psycho-Cybernetics by Maxwell Maltz reveals how your self-image acts like a cybernetic system, influencing success, confidence, and happiness. Learn how to reprogram it using visualization techniques."
 keywords: "Psycho Cybernetics summary, Maxwell Maltz, self-image, cybernetics, visualization, goal setting, mental programming, personal development, change self-image, success mindset"
+amazon: "https://amzn.to/2UDh8OV"
+infographic_form_id: "10298661"
+infographic_form_uid: "b40ff5c108"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
