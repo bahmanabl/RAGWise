@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/PLPvt3WV-QY/mqdefault.jpg
 youtube: https://www.youtube.com/embed/PLPvt3WV-QY
 description: "Learn timeless life and relationship wisdom from over 700 elders in '30 Lessons for Living' by Karl Pillemer. Discover how to build a meaningful life through communication, values, and love."
 keywords: "30 Lessons for Living summary, Karl Pillemer book summary, relationship advice from elders, timeless life lessons, marriage wisdom, how to choose a partner, communication in relationships, life advice from older people"
+amazon: "https://amzn.to/42SoKzc"
+infographic_form_id: "10299168"
+infographic_form_uid: "f24555b667"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -125,15 +128,3 @@ When older couples share their wisdom with younger ones, they often say that hav
 
 So, in summary, building long term relationship is very difficult and we can learn a lot from older people. Listen to both your heart and head for finding the right partner. Learn to communicate effectively with your partner. And always have respect and use humor to ease tension.
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/30lessonsforliving" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    Download pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/49tSIvU" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
