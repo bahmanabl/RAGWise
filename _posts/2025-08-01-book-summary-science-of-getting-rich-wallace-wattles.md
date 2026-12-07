@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/t4giPQYQePs/mqdefault.jpg
 youtube: https://www.youtube.com/embed/t4giPQYQePs
 description: "The Science of Getting Rich by Wallace Wattles reveals a practical method for creating wealth by aligning your thoughts, gratitude, and daily actions with abundance. Learn the four key principles of thought, gratitude, present-focused action, and efficiency from this timeless classic."
 keywords: "The Science of Getting Rich summary, Wallace Wattles book summary, how to get rich, power of thought, gratitude and wealth, present moment action, efficient success habits, abundance mindset, law of attraction money"
+amazon: "https://amzn.to/3waWjez"
+infographic_form_id: "10298711"
+infographic_form_uid: "ec643af78c"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
