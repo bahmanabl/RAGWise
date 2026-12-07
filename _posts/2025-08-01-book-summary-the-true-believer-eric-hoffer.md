@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/3KtYmq6t6PM/mqdefault.jpg
 youtube: https://www.youtube.com/embed/3KtYmq6t6PM
 description: "The True Believer by Eric Hoffer explains why people join mass movements and how frustration, identity loss, and hatred fuel group fanaticism."
 keywords: "The True Believer summary, Eric Hoffer, mass movements, group psychology, political fanaticism, social identity, true believer mentality, book summary"
+amazon: "https://amzn.to/36RpCan"
+infographic_form_id: "10299080"
+infographic_form_uid: "89034abf4a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
