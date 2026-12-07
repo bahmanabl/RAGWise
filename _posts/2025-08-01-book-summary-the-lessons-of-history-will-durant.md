@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/dKzw3EJQ0mg/mqdefault.jpg
 youtube: https://www.youtube.com/embed/dKzw3EJQ0mg
 description: "The Lessons of History by Will Durant explores timeless truths about human nature, war, inequality, and social evolution across 5,000 years of civilization."
 keywords: "The Lessons of History summary, Will Durant, human nature, inequality, war and peace, social evolution, historical insights, book summary"
+amazon: "https://amzn.to/3eSDfco"
+infographic_form_id: "10298966"
+infographic_form_uid: "18ad3344d8"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
