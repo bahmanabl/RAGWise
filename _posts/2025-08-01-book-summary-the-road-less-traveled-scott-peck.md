@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/2rJfti9ZcSw/mqdefault.jpg
 youtube: https://www.youtube.com/embed/2rJfti9ZcSw
 description: "The Road Less Traveled by M. Scott Peck offers profound insights on personal growth, responsibility, delayed gratification, and the true meaning of love."
 keywords: "The Road Less Traveled summary, M. Scott Peck, personal growth, self-discipline, responsibility, delayed gratification, psychology of love, spiritual growth, book summary"
+amazon: "https://amzn.to/3eBlLR6"
+infographic_form_id: "10299033"
+infographic_form_uid: "bede7b721e"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
