@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/PSfwoKyEKfY/mqdefault.jpg
 youtube: https://www.youtube.com/embed/PSfwoKyEKfY
 description: "Mastery by Robert Greene explores how legendary figures like Leonardo da Vinci, Darwin, and Coltrane discovered their calling, underwent deep apprenticeships, and unlocked creative genius through deliberate practice. Learn how to follow the same path to mastery in your own life."
 keywords: "Mastery Robert Greene summary, book summary Mastery, how to find your calling, apprenticeship, creative process, Leonardo da Vinci, Charles Darwin, John Coltrane, self-development, mastery steps"
+amazon: "https://amzn.to/3qaLrLc"
+infographic_form_id: "10298463"
+infographic_form_uid: "847a22f5ec"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
