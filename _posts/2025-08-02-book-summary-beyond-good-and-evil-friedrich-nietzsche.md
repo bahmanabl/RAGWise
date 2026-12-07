@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/kxIWC6dF4LQ/mqdefault.jpg
 youtube: https://www.youtube.com/embed/kxIWC6dF4LQ
 description: "Beyond Good and Evil book summary by Friedrich Nietzsche distilled into key lessons. Explore core ideas on power, truth, and values in this concise and SEO-friendly summary of Nietzsche’s philosophical work."
 keywords: "Beyond Good and Evil summary, Friedrich Nietzsche, Nietzsche book summary, philosophy book summary, power and truth, moral values, western philosophy, personal development"
+amazon: "https://amzn.to/3bPh7jk"
+infographic_form_id: "10299217"
+infographic_form_uid: "c4e5b9a10a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -57,8 +60,3 @@ For Nietzsche, it is always worth asking whether our values serve us or diminish
 Overall this book is a good one to introduce you to different perspectives and maybe help you understand the people who see the world differently.
 <br>
 
-<p style="text-align: center;">
-  <a href="https://amzn.to/3bPh7jk" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
