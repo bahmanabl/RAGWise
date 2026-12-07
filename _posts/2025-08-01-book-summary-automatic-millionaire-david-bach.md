@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/_W81Sqxvmtg/mqdefault.jpg
 youtube: https://www.youtube.com/embed/_W81Sqxvmtg
 description: "The Automatic Millionaire by David Bach shows how ordinary people can build lasting wealth with simple habits. Learn to pay yourself first, automate your savings, and use smart strategies like owning your home and the Latte Factor to grow rich over time."
 keywords: "Automatic Millionaire summary, David Bach book summary, pay yourself first, latte factor, personal finance, automatic savings, money management, build wealth, retire rich"
+amazon: "https://amzn.to/394clh9"
+infographic_form_id: "10296982"
+infographic_form_uid: "5c1f32da47"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
