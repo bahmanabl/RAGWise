@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/QM7k3dfXRoU/mqdefault.jpg
 youtube: https://www.youtube.com/embed/QM7k3dfXRoU
 description: "Braving the Wilderness by Brené Brown explores how true belonging requires the courage to be yourself. Learn five key lessons on authenticity, loneliness, empathy, civil discourse, and human connection drawn from her groundbreaking work on vulnerability and connection."
 keywords: "Braving the Wilderness summary, Brené Brown book summary, true belonging, courage to be yourself, how to deal with loneliness, authenticity, empathy, connection, collective joy, civil discourse"
+amazon: "https://amzn.to/3fWFUos"
+infographic_form_id: "10297045"
+infographic_form_uid: "1763d209e9"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
