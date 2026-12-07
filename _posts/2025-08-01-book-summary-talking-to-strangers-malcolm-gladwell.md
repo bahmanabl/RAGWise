@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/t-B2nMjnttE/mqdefault.jpg
 youtube: https://www.youtube.com/embed/t-B2nMjnttE
 description: "Malcolm Gladwell’s 'Talking to Strangers' explores why we misjudge strangers, the dangers of defaulting to truth, and how behavior and context influence our perceptions and interactions."
 keywords: "Talking to Strangers, Malcolm Gladwell, Talking to Strangers summary, misjudging strangers, default to truth, transparency illusion, behavior and context, psychology of trust, Malcolm Gladwell book summary"
+amazon: "https://amzn.to/3qPeS5Q"
+infographic_form_id: "10298788"
+infographic_form_uid: "ceb71d683a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -66,10 +69,3 @@ So to summarize, the first set of mistakes we make with strangers is the default
 If I want to put this whole book in just one sentence, it would be this:
 
 Don't look at the stranger and jump to conclusions. Look at the stranger's world.
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3qPeS5Q" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
