@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/HesmaHyX66U/mqdefault.jpg
 youtube: https://www.youtube.com/embed/HesmaHyX66U
 description: "Essentialism by Greg McKeown reveals how to do less but better by focusing on what truly matters. Learn how to eliminate the non-essential, prioritize effectively, and take control of your time and energy for a more meaningful life."
 keywords: "Essentialism book summary, Greg McKeown summary, how to do less but better, productivity hacks, prioritize effectively, eliminate distractions, essentialism lifestyle"
+amazon: "https://amzn.to/3xckQAV"
+infographic_form_id: "10297176"
+infographic_form_uid: "13102c7446"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
