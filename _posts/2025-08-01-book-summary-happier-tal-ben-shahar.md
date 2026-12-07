@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/zBWo88WcICc/mqdefault.jpg
 youtube: https://www.youtube.com/embed/zBWo88WcICc
 description: "Unlock the science of happiness with insights from 'Happier' by Tal Ben-Shahar. Learn why happiness is the ultimate goal, how to balance present joy with future goals, and why deep relationships are key to lasting fulfillment."
 keywords: "Happier summary, Tal Ben-Shahar book, how to be happier, happiness psychology, balance present and future, happiness and relationships, positive psychology tips"
+amazon: "https://amzn.to/3q0cbNZ"
+infographic_form_id: "10297254"
+infographic_form_uid: "4838fe0950"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
