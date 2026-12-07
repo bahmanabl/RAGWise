@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/Ik-x5x9MYRs/mqdefault.jpg
 youtube: https://www.youtube.com/embed/Ik-x5x9MYRs
 description: "Jim Rohn's The Five Major Pieces to the Life Puzzle explores mindset, attitude, action, results, and lifestyle as the core components for achieving personal success and fulfillment."
 keywords: "Jim Rohn book summary, Five Major Pieces to the Life Puzzle, personal development, success mindset, self-discipline, achieving goals, philosophy of success, lifestyle design"
+amazon: "https://amzn.to/3g5b4HT"
+infographic_form_id: "10297209"
+infographic_form_uid: "86c2276f61"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
