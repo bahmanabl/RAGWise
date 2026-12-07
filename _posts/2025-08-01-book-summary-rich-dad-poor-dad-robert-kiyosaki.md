@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/XBfahxP348Q/mqdefault.jpg
 youtube: https://www.youtube.com/embed/XBfahxP348Q
 description: "Rich Dad Poor Dad by Robert Kiyosaki reveals the mindset and financial strategies of the wealthy, teaching how to build assets, escape the rat race, and achieve financial independence."
 keywords: "Rich Dad Poor Dad summary, Robert Kiyosaki, financial education, build wealth, assets vs liabilities, passive income, investing, money management, book summary"
+amazon: "https://amzn.to/3hRLebi"
+infographic_form_id: "10298695"
+infographic_form_uid: "4f60656c61"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
