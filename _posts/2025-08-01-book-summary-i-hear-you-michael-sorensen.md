@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/OSdlbWMG0n4/mqdefault.jpg
 youtube: https://www.youtube.com/embed/OSdlbWMG0n4
 description: "I Hear You by Michael Sorensen offers a simple four-step process to improve communication and deepen relationships through emotional validation and effective listening."
 keywords: "I Hear You summary, Michael Sorensen, emotional validation, active listening, communication skills, relationship advice, how to be a better listener, book summary"
+amazon: "https://amzn.to/30KRVp7"
+infographic_form_id: "10297662"
+infographic_form_uid: "550076a53f"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
