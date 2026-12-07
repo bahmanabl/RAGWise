@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/nFtnSgYzNFc/mqdefault.jpg
 youtube: https://www.youtube.com/embed/nFtnSgYzNFc
 description: "Explore the emotional and cultural masks men wear in 'The Mask of Masculinity' by Lewis Howes. Learn how letting go of outdated views on masculinity can lead to deeper relationships, emotional freedom, and personal growth."
 keywords: "The Mask of Masculinity summary, Lewis Howes book summary, toxic masculinity, redefining manhood, emotional vulnerability men, male personal growth, masculinity and mental health"
+amazon: "https://amzn.to/3YUoOfK"
+infographic_form_id: "10299004"
+infographic_form_uid: "5655e096b6"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
