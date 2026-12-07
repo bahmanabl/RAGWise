@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/MmG-WLQqvks/mqdefault.jpg
 youtube: https://www.youtube.com/embed/MmG-WLQqvks
 description: "Unlock the power of belief with Joseph Murphy’s 'Believe in Yourself'—learn how subconscious programming shapes your reality and how to rewire it through repetition and positive thinking."
 keywords: "Believe in Yourself, Joseph Murphy, Believe in Yourself summary, subconscious mind, self-belief, reprogramming the mind, positive thinking, Joseph Murphy book summary"
+amazon: "https://amzn.to/3e0xNWT"
+infographic_form_id: "10296999"
+infographic_form_uid: "25c133aded"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
