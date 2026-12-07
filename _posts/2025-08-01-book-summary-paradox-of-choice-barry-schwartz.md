@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/vV7wXWPNxHI/mqdefault.jpg
 youtube: https://www.youtube.com/embed/vV7wXWPNxHI
 description: "The Paradox of Choice by Barry Schwartz reveals how having too many options can lead to regret, self-blame, and dissatisfaction. Learn four key psychological reasons why more choice can actually make us less happy, and how to find freedom within limits."
 keywords: "The Paradox of Choice summary, Barry Schwartz book summary, psychology of decision making, choice overload, decision regret, opportunity cost, maximizing satisfaction, freedom and choice"
+amazon: "https://amzn.to/3nN9dMK"
+infographic_form_id: "10298615"
+infographic_form_uid: "5d7a4ab0a7"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
