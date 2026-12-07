@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/jfbFDcfBGUY/mqdefault.jpg
 youtube: https://www.youtube.com/embed/jfbFDcfBGUY
 description: "Discover how to build life-changing habits with James Clear’s Atomic Habits. Learn how tiny daily changes—based on identity, systems, and four behavior rules—can lead to lasting success."
 keywords: "Atomic Habits summary, James Clear book summary, habit formation strategies, identity-based habits, systems vs goals, how to build good habits, personal development, daily routines for success"
+amazon: "https://link.amazon/B08K5LbBq"
+infographic_form_id: "10299191"
+infographic_form_uid: "91afd4d51c"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -55,12 +58,4 @@ Let’s say you want to build a new habit. You start changing your beliefs and y
  
 
 Ultimately, what makes the difference in the quality of people’s lives is the small daily things that they do over a long period. Success is the product of daily habits—not once-in-a-lifetime transformations. If you want to predict where you’ll end up in life, look at the things you do every day. They will compound over time and massively affect your life. A good question you can ask yourself today is, what is one thing that is easy to do, that will help me to move toward my goals, and I am not doing it already? Start doing it from today and that small thing will have a huge impact on the quality of your life ten or twenty years down the line.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3Lk307W" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
