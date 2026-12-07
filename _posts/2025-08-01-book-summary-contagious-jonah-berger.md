@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/mZRlS0jrajI/mqdefault.jpg
 youtube: https://www.youtube.com/embed/mZRlS0jrajI
 description: "Explore Jonah Berger’s 'Contagious' and learn how to make ideas, products, and content go viral using the STEPPS framework—social currency, triggers, emotions, public visibility, practical value, and stories."
 keywords: "Contagious, Jonah Berger, Contagious summary, viral marketing, Jonah Berger book summary, STEPPS framework, word-of-mouth marketing, how things go viral, social influence, brand storytelling"
+amazon: "https://amzn.to/3ctkVZ1"
+infographic_form_id: "10297122"
+infographic_form_uid: "bc83205e69"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -69,9 +72,3 @@ All of us know the tale of the Trojan Horse. Have you ever wondered why that is?
  
 In summary, to make your product contagious by taking advantage of the power of word of mouth, simply follow the STEEPS formula, make sharing information about your product a form of social currency for people, use triggers, and arouse emotions to get them to share your content, make your product publicly visible and practically valuable, and finally build a compelling story around it. 
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3ctkVZ1" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
