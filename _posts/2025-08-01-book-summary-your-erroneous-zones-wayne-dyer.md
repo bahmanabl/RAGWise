@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/onLndkCtdNE/mqdefault.jpg
 youtube: https://www.youtube.com/embed/onLndkCtdNE
 description: "Your Erroneous Zones by Dr. Wayne Dyer is a powerful guide to overcoming guilt, worry, and anger by taking control of your thoughts and emotions. Learn practical strategies to live fully in the present and break free from negative patterns that hold you back."
 keywords: "Your Erroneous Zones summary, Wayne Dyer book summary, personal development, stop guilt and worry, anger control, live in the present, self-help classic, spirituality"
+amazon: "https://amzn.to/3qP91MG"
+infographic_form_id: "10299153"
+infographic_form_uid: "87f23756f6"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
