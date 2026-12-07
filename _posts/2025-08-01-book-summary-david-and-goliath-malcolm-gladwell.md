@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/9ltBXtCqFmg/mqdefault.jpg
 youtube: https://www.youtube.com/embed/9ltBXtCqFmg
 description: "Discover how perceived weaknesses can become strengths in Malcolm Gladwell’s 'David and Goliath'—learn the hidden advantages of disadvantages and how to challenge giants by playing your own game."
 keywords: "David and Goliath, Malcolm Gladwell, David and Goliath summary, advantages of disadvantages, overcoming adversity, psychology of strength, underdog success, Malcolm Gladwell book summary"
+amazon: "https://amzn.to/2WuDYcn"
+infographic_form_id: "10297150"
+infographic_form_uid: "d346817ea2"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -60,11 +63,4 @@ David played his game of Slingshot. He did not go for a close combat with Goliat
 <br>
 So, in summary, just remember this, Giants are not as strong and powerful as they seem and sometimes a shepherd boy has a sling in his pocket.
 
-Subscribe and tune in, See you in the next summary.
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/2WuDYcn" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
