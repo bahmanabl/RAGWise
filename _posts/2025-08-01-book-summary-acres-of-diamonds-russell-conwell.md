@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/GeejS09AxaQ/mqdefault.jpg
 youtube: https://www.youtube.com/embed/GeejS09AxaQ
 description: "Acres of Diamonds by Russell Conwell teaches that true wealth and opportunity often lie right in front of us—if we learn to recognize and cultivate it."
 keywords: "Acres of Diamonds summary, Russell Conwell, personal development, hidden opportunities, self-reliance, success mindset, find wealth within, book summary"
+amazon: "https://amzn.to/3gPsbxt"
+infographic_form_id: "10296931"
+infographic_form_uid: "5fd0c34fe9"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
