@@ -57,9 +57,3 @@ Just believe. Believing will give you the power to succeed in everything you und
  
 With the constant amount of bad news that surrounds us on any given day, I’m a true believer that we must carefully monitor what we watch and consume in our mental diets, but more importantly, make it a daily habit to study success and personal development. 
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3fk57sd" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
