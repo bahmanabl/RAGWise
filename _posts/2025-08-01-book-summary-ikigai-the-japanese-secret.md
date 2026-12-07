@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/Wh5LNeamJr4/mqdefault.jpg
 youtube: https://www.youtube.com/embed/Wh5LNeamJr4
 description: "Discover the Japanese concept of Ikigai and how it leads to a longer, healthier, and more fulfilling life by combining purpose, passion, skill, and contribution to the world."
 keywords: "Ikigai, Ikigai summary, Japanese longevity secret, purpose in life, reason for living, Okinawa lifestyle, flow state, personal development, healthy aging, happiness"
+amazon: "https://amzn.to/3eG6Isf"
+infographic_form_id: "10298273"
+infographic_form_uid: "734e909854"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -54,9 +57,3 @@ A state in which you are focused on what you are doing, free from all other conc
 
 Living a long, happy, and healthy life depends on eating well and getting plenty of exercise. But longevity extends beyond such simple practices. By finding a purpose that drives you each and every day, you can focus your energy and live a long and happy life.
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3eG6Isf" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
