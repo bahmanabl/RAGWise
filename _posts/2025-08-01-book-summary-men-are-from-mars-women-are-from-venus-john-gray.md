@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/ibfHhZh2FSM/mqdefault.jpg
 youtube: https://www.youtube.com/embed/ibfHhZh2FSM
 description: "Men Are from Mars, Women Are from Venus by John Gray explores the key emotional and communication differences between men and women to build better relationships."
 keywords: "Men Are from Mars Women Are from Venus summary, John Gray, relationship advice, gender differences, communication in relationships, emotional needs, book summary"
+amazon: "https://amzn.to/2CcgH82"
+infographic_form_id: "10298516"
+infographic_form_uid: "e91f83d96b"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
