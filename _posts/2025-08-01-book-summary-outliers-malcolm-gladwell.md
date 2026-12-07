@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/t-0cnCg5Sd4/mqdefault.jpg
 youtube: https://www.youtube.com/embed/t-0cnCg5Sd4
 description: "Discover key insights from Malcolm Gladwell’s 'Outliers' and learn how success is shaped by hidden factors like timing, culture, and opportunity—not just talent and hard work."
 keywords: "Outliers, Malcolm Gladwell, Outliers summary, success factors, 10000 hour rule, hidden influences, cultural legacy, psychology of success, talent vs opportunity, Malcolm Gladwell book summary"
+amazon: "https://amzn.to/3isJaYr"
+infographic_form_id: "10298584"
+infographic_form_uid: "8169dc1a45"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -52,10 +55,3 @@ You probably have heard that Asians are good at math. Some might disagree with t
 
 <br> 
 So to summarize, no one who becomes an extraordinarily successful outlier is an island, and being an outlier is the result of an often unlikely series of opportunities, lucky breaks, and occurrences that combine to create the precise conditions that allow such achievement.
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3isJaYr" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
