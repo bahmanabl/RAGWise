@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/kcgwf6-OBfs/mqdefault.jpg
 youtube: https://www.youtube.com/embed/kcgwf6-OBfs
 description: "Claude Bristol’s 'TNT: It Rocks the Earth' reveals how belief, faith, and listening to your inner voice can unlock personal power and create extraordinary life transformations."
 keywords: "TNT It Rocks the Earth, Claude Bristol, TNT summary, power of belief, inner voice, faith and success, personal development, subconscious mind, Claude Bristol book summary"
+amazon: "https://amzn.to/3mp1KF5"
+infographic_form_id: "10299093"
+infographic_form_uid: "b6667784fe"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -77,9 +80,3 @@ Everything that anyone has ever done constructively has been done from within hi
 
 And here we have it. The summary of TNT: It Rocks the Earth. I’ll put the link to the audiobook in the description. I totally recommend listening to it. It’s just one hour and is free on YouTube. 
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3mp1KF5" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
