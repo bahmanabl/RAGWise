@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/HjvHrbXmRN0/mqdefault.jpg
 youtube: https://www.youtube.com/embed/HjvHrbXmRN0
 description: "The Alchemist by Paulo Coelho is a timeless story about following your dreams, listening to your heart, and discovering the treasure within."
 keywords: "The Alchemist summary, Paulo Coelho, personal legend, follow your dreams, spiritual journey, soul of the world, book summary, Santiago's journey"
+amazon: "https://amzn.to/3egCCsK"
+infographic_form_id: "10298845"
+infographic_form_uid: "e4475d5bf2"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
