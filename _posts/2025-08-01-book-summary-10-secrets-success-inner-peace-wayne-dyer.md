@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/I9L4NgvIwOA/mqdefault.jpg
 youtube: https://www.youtube.com/embed/I9L4NgvIwOA
 description: "In 10 Secrets for Success and Inner Peace, Wayne Dyer shares timeless wisdom to help you live with purpose, embrace your divinity, and find lasting inner peace through practical spiritual principles."
 keywords: "10 Secrets for Success and Inner Peace summary, Wayne Dyer, personal growth, spirituality, inner peace, self-development, live with purpose, meditation, self-love, success principles"
+amazon: "https://amzn.to/3gcEFhT"
+infographic_form_id: "10296918"
+infographic_form_uid: "6b4f0b05fa"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
