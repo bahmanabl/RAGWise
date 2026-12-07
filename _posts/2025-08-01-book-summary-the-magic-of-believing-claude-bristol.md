@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/pT4hnLvl8Mw/mqdefault.jpg
 youtube: https://www.youtube.com/embed/pT4hnLvl8Mw
 description: "Unlock the power of belief with Claude Bristol’s 'The Magic of Believing'—learn how your thoughts, subconscious mind, and unwavering faith shape your reality and success."
 keywords: "The Magic of Believing, Claude Bristol, The Magic of Believing summary, power of belief, subconscious mind, positive thinking, belief and success, Claude Bristol book summary"
+amazon: "https://amzn.to/3fk57sd"
+infographic_form_id: "10298989"
+infographic_form_uid: "475d0d46f9"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
