@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/z5oQrmgiYRY/mqdefault.jpg
 youtube: https://www.youtube.com/embed/z5oQrmgiYRY
 description: "Learn how to live a more meaningful and intentional life through storytelling in Donald Miller’s 'A Million Miles in a Thousand Years.' Discover why challenges, transformation, and purpose are the keys to a fulfilling story—and a fulfilling life."
 keywords: "A Million Miles in a Thousand Years summary, Donald Miller book, living a better life story, life transformation books, personal growth through challenges, meaningful life guide, storytelling and self-development"
+amazon: "https://amzn.to/3BLVeOZ"
+infographic_form_id: "10299180"
+infographic_form_uid: "045d0808a5"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -41,12 +44,3 @@ In the end, Donald's life had become a great story. He had gone from being stuck
 
 We can all learn from Miller to make our own lives into great stories. We should welcome challenges instead of running from them, as they make our lives more meaningful and help us grow. Only through overcoming challenges can we grow to become better versions of ourselves.
 
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3BLVeOZ" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
