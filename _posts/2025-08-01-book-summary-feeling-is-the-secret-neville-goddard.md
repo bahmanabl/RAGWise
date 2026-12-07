@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/DD_yk4rJ-_E/mqdefault.jpg
 youtube: https://www.youtube.com/embed/DD_yk4rJ-_E
 description: "Explore Neville Goddard’s 'Feeling Is the Secret' and learn how to transform your life by impressing your subconscious with vivid feelings of your desires already fulfilled."
 keywords: "Feeling Is the Secret, Neville Goddard, Feeling Is the Secret summary, law of assumption, subconscious mind, manifestation, feeling creates reality, Neville Goddard book summary"
+amazon: "https://amzn.to/3pUDlXs"
+infographic_form_id: "10297192"
+infographic_form_uid: "192f48492d"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -38,9 +41,3 @@ Decide what is it that you want to attract to your life and begin to feel it. Cr
 
 This becomes even more important when you realize that you don't attract what you want, but what you are. Neville writes: “to seek on the outside that which you don't feel you are, is to seek in vain, for we never find that which we want, we find only that which we are.” To realize your desired state, you must feel as if you have already achieved it. Changing your feelings means changing your destiny. My mentor, Jim Ryan used to tell me “your life is not going to change until you change. And if you change, everything in your life will change.” So believe in yourself and start changing who you are and become the person that has the things that you want by feeling as if you've already achieved them. I’ll end the video with one of my most favorite quotes from Henry David Thoreau, “If one advances confidently in the direction of his dreams, and endeavors to live the life which he has imagined, he will meet with a success unexpected in common hours.”
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3pUDlXs" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
