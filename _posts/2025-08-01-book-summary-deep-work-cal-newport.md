@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/CN2Ta21lBp0/mqdefault.jpg
 youtube: https://www.youtube.com/embed/CN2Ta21lBp0
 description: "Master the art of focused productivity with Cal Newport’s 'Deep Work'. Learn how eliminating distractions, reducing social media use, and embracing boredom can help you produce high-value work and boost creativity."
 keywords: "Deep Work summary, Cal Newport productivity, focused work techniques, how to focus better, quit social media for productivity, deep work strategies, creative thinking tips"
+amazon: "https://amzn.to/3KJUYVu"
+infographic_form_id: "10297162"
+infographic_form_uid: "e577c03212"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
