@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/4Fy68dJcg4s/mqdefault.jpg
 youtube: https://www.youtube.com/embed/4Fy68dJcg4s
 description: "Learn how to build world-changing ventures using exponential technologies like AI and sensors in this summary of 'Bold' by Peter Diamandis and Steven Kotler. Discover how entrepreneurs can create massive impact with focused innovation and disruptive thinking."
 keywords: "Bold book summary, Peter Diamandis summary, Steven Kotler summary, exponential technology, AI entrepreneurship, skunk works innovation, exponential growth startups"
+amazon: "https://amzn.to/48UqGJh"
+infographic_form_id: "10299227"
+infographic_form_uid: "3114297200"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -65,16 +68,3 @@ They basically built this amazing jet with just a handshake, the freedom to do w
  
 So, in summary, Bold is all about how exponential technology has made it possible for regular folks like us to change the world. It's like they've given us the tools to create the future of the world. It also talks about what exponential technologies entrepreneurs should focus on in the future to have the most impact. It also tells that having a focused environment setup can greatly accelerate innovation.
 
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/bold" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/48UqGJh" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
