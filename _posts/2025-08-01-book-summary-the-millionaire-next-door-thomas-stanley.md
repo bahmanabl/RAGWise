@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/k-XSgdyC4jw/mqdefault.jpg
 youtube: https://www.youtube.com/embed/k-XSgdyC4jw
 description: "The Millionaire Next Door reveals surprising habits of real millionaires, focusing on frugality, financial independence, and investing wisely."
 keywords: "The Millionaire Next Door summary, Thomas Stanley, how millionaires live, financial independence, frugality, budgeting, wealth habits, smart investing, book summary"
+amazon: "https://amzn.to/3sJrCvS"
+infographic_form_id: "10296896"
+infographic_form_uid: "506068b7de"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
