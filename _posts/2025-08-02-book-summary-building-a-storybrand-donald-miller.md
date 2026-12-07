@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/qa_-nkFXCrA/mqdefault.jpg
 youtube: https://www.youtube.com/embed/qa_-nkFXCrA
 description: "Building a StoryBrand book summary by Donald Miller explains how to clarify your message using a proven storytelling framework that grabs attention and drives customer engagement."
 keywords: "Building a StoryBrand summary, Donald Miller, marketing storytelling, business communication, brand message, story framework, customer engagement, personal development"
+amazon: "https://link.amazon/B03mn5tQV"
+infographic_form_id: "10299241"
+infographic_form_uid: "cfd3082513"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -77,12 +80,4 @@ If Harry Potter or Luke Skywalker fail, they will face dire consequences.
 <br>
  
 These are proven story frameworks and you can use these tips to make sure that your message will grab the attention of people and build a connection with people. 
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3EwkFFI" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
