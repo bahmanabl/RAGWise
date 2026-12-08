@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/1DL6ph3d-R0/mqdefault.jpg
 youtube: https://www.youtube.com/embed/1DL6ph3d-R0
 description: "Discover how taking responsibility improves self-esteem and gives you control over your life in Nathaniel Branden’s powerful book."
 keywords: "Taking Responsibility summary, Nathaniel Branden book, self-esteem, personal accountability, self-help, ownership mindset"
+amazon: "https://amzn.to/3rutnO4"
+infographic_form_id: "10304384"
+infographic_form_uid: "962f9dfcce"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
