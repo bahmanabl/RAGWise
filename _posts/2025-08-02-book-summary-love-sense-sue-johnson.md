@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/3OCZ3Zhjmhc/mqdefault.jpg
 youtube: https://www.youtube.com/embed/3OCZ3Zhjmhc
 description: "Discover the science of lasting love with Sue Johnson’s 'Love Sense.' Learn why emotional bonds matter, how we're wired for monogamy, and why emotional dependence can actually make relationships thrive."
 keywords: "Love Sense summary, Sue Johnson book, emotional bonding, science of love, attachment theory, lasting relationships, monogamy, emotional support"
+amazon: "https://amzn.to/3TSDaNe"
+infographic_form_id: "10299479"
+infographic_form_uid: "fee6e2c306"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -58,15 +61,3 @@ If someone were to describe you as emotionally “dependent,” how would you re
 
 So, in summary, love relationships are essential for our well-being. And even though it’s hard to define love, it has always been a part of human experience. Also, nature has equipped us to stay with one partner for a lifetime. And it’s totally okay to rely on your partner for emotional support.
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/lovesense" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3TSDaNe" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
