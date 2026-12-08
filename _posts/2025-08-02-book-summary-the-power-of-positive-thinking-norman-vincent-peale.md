@@ -56,9 +56,4 @@ The mind and the body are very related. Like when you experience stress, it can 
  
 So, in summary, no matter how big your problems are, they can be overcome by the power of positive thinking. By getting rid of worrying and focusing on positive outcomes, you can almost face any problems. And faith in a higher power usually helps us in our quest for positive thinking. 
 
-<p style="text-align: center;">
-  <a href="https://amzn.to/3HypBuC" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
