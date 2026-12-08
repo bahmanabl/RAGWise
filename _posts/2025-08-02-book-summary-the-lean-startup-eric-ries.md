@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/_x1-2ouO454/mqdefault.jpg
 youtube: https://www.youtube.com/embed/_x1-2ouO454
 description: "Learn how to launch, test, and grow a successful startup using Eric Ries’ Lean Startup method: MVPs, validated learning, and smart pivots."
 keywords: "The Lean Startup summary, Eric Ries book, build-measure-learn, startup strategy, MVP, validated learning, entrepreneurship"
+amazon: "https://amzn.to/47MUjvV"
+infographic_form_id: "10304572"
+infographic_form_uid: "318ac3957e"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -61,16 +64,3 @@ Let's say you have a testable hypothesis and run an experiment to validate that.
  
 
 So, in summary, the goal of a lean startup is to learn what the customers want, as quickly as possible. For that, you've got to define your leap-of-faith assumptions and test them with a Minimum Viable Product (MVP). This MVP helps you run experiments to check if your assumptions are right or not. That's when you go through the Build-Measure-Learn loop, using validated learning and then deciding whether to pivot or preserve.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/theleanstartup" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/47MUjvV" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
