@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/mzeVBlaDDio/mqdefault.jpg
 youtube: https://www.youtube.com/embed/mzeVBlaDDio
 description: "Explore how your emotions, experiences, and mindset shape financial decisions in Morgan Housel’s 'The Psychology of Money.' Learn why luck matters, why irrational behavior is common, and how to build lasting wealth with smart thinking."
 keywords: "The Psychology of Money summary, Morgan Housel book, money mindset, financial behavior, wealth psychology, luck and money, emotional finance, personal finance habits"
+amazon: "https://amzn.to/49cg9JM"
+infographic_form_id: "10304704"
+infographic_form_uid: "ac934d7d9a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -59,16 +62,3 @@ There is this guy, Heinz Berggruen who lived in Nazi Germany in 1936. He was for
 <br>
  
 So in summary, making money choices isn’t as neat as it seems in economics textbooks. Our personal experiences, specially the ones when we were young has a huge impact on what we decide to do with our money. Also luck plays a bigger role in financial successes than you might think. You can be wrong most of the time and still make a fortune.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/thepsychologyofmoney" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/49cg9JM" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
