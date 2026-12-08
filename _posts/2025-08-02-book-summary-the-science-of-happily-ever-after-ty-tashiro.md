@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/EB4UX5lOfx8/mqdefault.jpg
 youtube: https://www.youtube.com/embed/EB4UX5lOfx8
 description: "The Science of Happily Ever After book summary by Ty Tashiro offers research-backed advice on choosing the right partner. Learn which traits truly matter for lasting love and relationship satisfaction."
 keywords: "The Science of Happily Ever After summary, Ty Tashiro, relationship advice, choosing the right partner, dating psychology, lasting love, emotional stability, personality traits, romantic relationships"
+amazon: "https://amzn.to/3zpQrRe"
+infographic_form_id: "10304750"
+infographic_form_uid: "5bac76b09a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -62,9 +65,3 @@ Think about your ideal partner and the traits you want him or her to have. What 
 
  I don’t think people should just coldly choose their partners based on some algorithm but I also think that relationships can be complicated and hard. And science can help us a bit in this regard to find out our happily ever after. 
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3zpQrRe" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
