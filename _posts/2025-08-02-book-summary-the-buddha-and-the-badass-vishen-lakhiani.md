@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/Ii53fZfX2Ko/mqdefault.jpg
 youtube: https://www.youtube.com/embed/Ii53fZfX2Ko
 description: "Discover how to align your soul and ambition with Vishen Lakhiani’s 'The Buddha and The Badass.' Learn how core values, bold visions, and intentional growth can unlock purpose and performance."
 keywords: "The Buddha and The Badass summary, Vishen Lakhiani book summary, personal growth, bold vision, foundational values, fulfilling work, Buddha and badass mindset, conscious entrepreneurship"
+amazon: "https://amzn.to/3Ia9bcE"
+infographic_form_id: "10304443"
+infographic_form_uid: "78a7bf29ea"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -59,16 +62,3 @@ Vishen says that focusing on success or failure is nonsense. He says that what m
   
 
 So in summary, Vishen challenges the idea of working hard for success and suggests focusing on fulfilling work instead by activating both the Buddha and the badass inside of us. But to really bring meaning to your life, you first need to know your foundational values. You also need to dream big and go beyond your self-imposed limits. And finally, what matters in life is not success, it’s making sure that you are constantly growing.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/buddhaandthebadass" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    Download pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3Ia9bcE" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
