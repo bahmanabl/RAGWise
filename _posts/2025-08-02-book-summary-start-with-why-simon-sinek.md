@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/XUQkPw0Gfrw/mqdefault.jpg
 youtube: https://www.youtube.com/embed/XUQkPw0Gfrw
 description: "Start With Why book summary by Simon Sinek breaks down the power of purpose-driven leadership. Discover why starting with 'why' inspires action, loyalty, and lasting success in business and life."
 keywords: "Start With Why summary, Simon Sinek, Start With Why book summary, leadership, purpose-driven leadership, inspire action, business success, personal development, marketing psychology"
+amazon: "https://amzn.to/3czEUUO"
+infographic_form_id: "10304354"
+infographic_form_uid: "67c5b2f95a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -54,10 +57,3 @@ Have you heard the name of Samuel Pierpont Langley? Probably not. But did you kn
  
 In summary, every successful business, individual, and movement starts with why. It’s their reason for doing something. This is the basis of every decision they make and every message they give. By doing so, they attract loyal customers and achieve long-term success.
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3czEUUO" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
