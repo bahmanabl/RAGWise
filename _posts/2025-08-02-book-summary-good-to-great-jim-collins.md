@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/tEYugQRiQe4/mqdefault.jpg
 youtube: https://www.youtube.com/embed/tEYugQRiQe4
 description: "Good to Great book summary by Jim Collins explores how companies achieve enduring success. Learn key concepts like the Hedgehog Concept, flywheel effect, and getting the right people for a business transformation."
 keywords: "Good to Great summary, Jim Collins, business book summary, Hedgehog Concept, flywheel effect, leadership, business transformation, organizational success, personal development"
+amazon: "https://amzn.to/33qZ8yK"
+infographic_form_id: "10299387"
+infographic_form_uid: "5d7f715f9d"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -62,9 +65,3 @@ Success comes from many tiny incremental pushes in the right direction. Good to 
  
 In summary, companies can make the leap from mediocrity to greatness by first bringing the right people into the company and then defining a clear simple path to follow. A small move forward every day in that direction will eventually build momentum and make the company great.
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/33qZ8yK" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
