@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/G0OQZ4WMa8M/mqdefault.jpg
 youtube: https://www.youtube.com/embed/G0OQZ4WMa8M
 description: "Explore Jiddu Krishnamurti’s ideas on self-awareness, freedom from authority, and true meditation in Freedom from the Known."
 keywords: "Freedom from the Known summary, Jiddu Krishnamurti book, spiritual awakening, meditation without system, self-awareness, Krishnamurti philosophy"
+amazon: "https://amzn.to/468UGAt"
+infographic_form_id: "10299321"
+infographic_form_uid: "61b3dc5e60"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -57,12 +60,4 @@ Meditation is a state of mind which looks at everything with complete attention,
 
 And here is a quick summary of the philosophy of the Krishnamurti. It seems to me that he had nothing to say and he just went to reject everything that others said. Some of his disciples went to him for decades to learn something but he never taught anything to them. To me, it seems he was an anti-authority person and wanted us to experience the unknown by ourselves and not rely on anyone or anything. 
 
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/468UGAt" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
