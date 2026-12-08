@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/tvARY0cFp68/mqdefault.jpg
 youtube: https://www.youtube.com/embed/tvARY0cFp68
 description: "Influence book summary by Robert Cialdini explores six powerful principles of persuasion used in everyday life. Learn how to ethically influence others and guard against manipulation."
 keywords: "Influence summary, Robert Cialdini, persuasion techniques, psychology of influence, principles of persuasion, social proof, reciprocity, scarcity, personal development"
+amazon: "https://amzn.to/3r8lZvd"
+infographic_form_id: "10299438"
+infographic_form_uid: "d1d14b97e8"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -77,13 +80,4 @@ Generally, we perceive something to be more valuable when it’s limited in avai
 
 <br>
 Each of these principles offers shortcuts to decision-making, but can also be used against us if we’re not mindful. You can use the insights from this book to positively influence others while protecting yourself from deception. Some say this book is “dangerous knowledge” because it shows how people are often misinformed and manipulated. That may be true, but I think it’s better for more people to be aware of these “weapons of influence” than continue living in the dark. 
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3r8lZvd" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
