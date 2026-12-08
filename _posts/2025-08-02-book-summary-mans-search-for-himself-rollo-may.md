@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/J3WvzkLoAb4/mqdefault.jpg
 youtube: https://www.youtube.com/embed/J3WvzkLoAb4
 description: "Discover key lessons from Rollo May’s Man’s Search for Himself on emptiness, loneliness, and turning anxiety into creativity."
 keywords: "Man’s Search for Himself summary, Rollo May book, existential psychology, anxiety and creativity, personal growth"
+amazon: "https://amzn.to/488wBed"
+infographic_form_id: "10299506"
+infographic_form_uid: "55c431166f"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -53,12 +56,4 @@ Rollo May doesn’t think of anxiety as a symptom to be removed but rather as a 
 <br>
  
 And here we have it. Hope we can all find a sense of direction that comes from our hearts and stay true to it. And remember that anxiety is not always a bad thing and it can be channeled for creativity.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/488wBed" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
