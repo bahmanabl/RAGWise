@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/o88w8og_AuU/mqdefault.jpg
 youtube: https://www.youtube.com/embed/o88w8og_AuU
 description: "Discover timeless relationship principles in Dale Carnegie’s classic book, How to Win Friends and Influence People. Learn how small habits like smiling, listening, and respecting opinions can instantly boost your personal and professional success."
 keywords: "How to Win Friends and Influence People summary, Dale Carnegie book summary, relationship skills, social influence tips, personal development books, how to be likable, improve communication, build better relationships"
+amazon: "https://amzn.to/3RlHQKm"
+infographic_form_id: "10299422"
+infographic_form_uid: "44205bb76d"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -53,12 +56,4 @@ Most of the time when people are sharing something and we think they’re wrong,
  
 So in summary, to be able to deal with people you need to focus on the other person and think in terms of their interests. Have a gentle smile and use their names often. Be interested ask questions and always respect their opinions even if they are wrong. Use these simple tips in your daily interactions with other people and you’ll see your relationships instantly improve.
 
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3RlHQKm" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
