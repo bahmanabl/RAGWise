@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/Ywvgr5csupQ/mqdefault.jpg
 youtube: https://www.youtube.com/embed/Ywvgr5csupQ
 description: "Discover timeless wisdom from Seneca’s 'On the Shortness of Life'—a powerful Stoic guide on how to live meaningfully by avoiding trivial pursuits and embracing purpose, clarity, and inner peace."
 keywords: "On the Shortness of Life summary, Seneca book summary, Stoic philosophy, living with purpose, time management wisdom, inner peace, ancient philosophy lessons"
+amazon: "https://amzn.to/3Skc4xz"
+infographic_form_id: "10304197"
+infographic_form_uid: "2f278a8b2a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -74,17 +77,3 @@ The important things in life can't be taken away by others. No one can take away
  
 <br>
 Living a fulfilling life doesn't mean you have to constantly look for approval from others or base your self-worth on their opinions. You should look to the people who have come before you and learn from their experiences. This will help you figure out your purpose in life and make a positive impact on the world. And don't underestimate the power of inner peace. It's crucial.
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/ontheshortnessoflife" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3Skc4xz" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
