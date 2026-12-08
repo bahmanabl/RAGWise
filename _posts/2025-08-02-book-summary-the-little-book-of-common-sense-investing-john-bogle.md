@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/zK1VVnu03MA/mqdefault.jpg
 youtube: https://www.youtube.com/embed/zK1VVnu03MA
 description: "Learn why John Bogle recommends low-cost index funds as the smartest way to invest and build long-term wealth, no expertise needed."
 keywords: "The Little Book of Common Sense Investing summary, John Bogle index fund, S&P 500 investing, VOO ETF, passive investing strategy"
+amazon: "https://amzn.to/3FlPTzk"
+infographic_form_id: "10304586"
+infographic_form_uid: "e9599cd9ab"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
