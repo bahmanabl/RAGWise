@@ -79,15 +79,3 @@ These temperaments can complement each other on a smaller scale, too. Every once
 <br>
  
 So, in summary, both introverts and extroverts have qualities that can be extremely valuable to the people in their environment. Many introverts are highly sensitive and respond strongly to their environment. Introverts can flip the switch and act like extroverts. Both personalities should be given the space they need to realize their potential.
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/quiet" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/40G2MxZ" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
