@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/LCxteuXEoP0/mqdefault.jpg
 youtube: https://www.youtube.com/embed/LCxteuXEoP0
 description: "Unlock your potential with Peter Drucker’s 'Managing Oneself.' Learn how to identify your strengths, refine your communication style, and plan a second career for a more fulfilling life."
 keywords: "Managing Oneself summary, Peter Drucker book, self-awareness, feedback analysis, strengths and weaknesses, second career, personal development, career fulfillment"
+amazon: "https://amzn.to/40NFDvK"
+infographic_form_id: "10299490"
+infographic_form_uid: "2444295f7f"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -52,18 +55,3 @@ Talking about a second career when you're still figuring out the first one might
 
 So, in summary, the book offers a way to help you figure out your strengths and weaknesses and how to work on them. By doing so, you can improve your relationships and navigate different working environments more effectively. It also encourages us to get a second job if we want real fulfilment in life.
 
-
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/managingoneself" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    Download pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/40NFDvK" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
