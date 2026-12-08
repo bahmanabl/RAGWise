@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/2bPpC29kfcI/mqdefault.jpg
 youtube: https://www.youtube.com/embed/2bPpC29kfcI
 description: "Discover how your childhood shapes your love life and how to build a conscious, lasting relationship with insights from Harville Hendrix."
 keywords: "Getting the Love You Want summary, Harville Hendrix book, childhood wounds, relationship healing, conscious love"
+amazon: "https://amzn.to/3NNoGLg"
+infographic_form_id: "10299347"
+infographic_form_uid: "58033df58d"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -46,15 +49,3 @@ But you know what? There's another desire that also affects who we choose as our
 
 So, in summary, we’re all trying to unconsciously recreate our childhood environment. And this is more obvious in the early days of the relationship and whom we choose as a partner. By becoming aware of our unconscious tendencies and hidden childhood wounds, we can choose a better partner and not rely on our partner to heal our wounds. 
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/gettingthelove" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3NNoGLg" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
