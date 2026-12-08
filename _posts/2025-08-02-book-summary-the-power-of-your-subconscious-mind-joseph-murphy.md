@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/SChuv953kZ4/mqdefault.jpg
 youtube: https://www.youtube.com/embed/SChuv953kZ4
 description: "Unlock the hidden power of your subconscious mind with Joseph Murphy’s timeless techniques. Learn how suggestion, belief, and sleep meditation can transform your life."
 keywords: "The Power of Your Subconscious Mind summary, Joseph Murphy book summary, subconscious mind healing, positive thinking techniques, sleep meditation for guidance"
+amazon: "https://amzn.to/3J3imvM"
+infographic_form_id: "10304670"
+infographic_form_uid: "f06d6beb2c"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -54,15 +57,3 @@ Did you know that we spend almost one-third of our lives asleep? Yup, that’s a
  
 So, in summary, your subconscious mind is a powerful tool that's always working, even when you're asleep. It's incredibly suggestible, which means that you can use it to overcome any challenge you might face in life. In fact, it's so powerful that it can even help heal serious illnesses once a positive thought has penetrated the subconscious mind. But here's the catch - your subconscious mind will only guide you if you ask it to. It's always there, waiting for you to call upon it for assistance. So if you're facing a difficult decision or need guidance, all you have to do is ask your subconscious mind for help. It will work behind the scenes, even when you're not consciously aware of it.
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/subconsciousmind" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3J3imvM" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
