@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/JvCA-zAVuxc/mqdefault.jpg
 youtube: https://www.youtube.com/embed/JvCA-zAVuxc
 description: "Discover Brené Brown’s life-changing insights in 'The Gifts of Imperfection.' Learn how to overcome shame, embrace vulnerability, and live wholeheartedly with self-worth and emotional resilience."
 keywords: "The Gifts of Imperfection summary, Brené Brown book summary, vulnerability and shame, wholehearted living, self-worth, emotional healing, personal growth, embracing imperfection"
+amazon: "https://amzn.to/49xtDQi"
+infographic_form_id: "10304482"
+infographic_form_uid: "0bf338a275"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -40,14 +43,3 @@ One of the key concepts in the book is the idea of "wholehearted living." Brown 
 So, in summary, Brené Brown talks about living an authentic life, choosing worthiness over shame and guilt. Basically, she encourages us to embrace all the messy, imperfect, and even heartbreaking parts of our lives and find joy in them. One of the things she talks about is the importance of owning our own stories and being willing to share them with someone we trust. It's not always easy to step into this kind of vulnerability, but Brené believes it's necessary for true connection and growth. She also acknowledges that this journey of living wholeheartedly can be confusing and even scary at times. It's a process that might terrify not only ourselves but also those around us. However, she reminds us that to live with an open heart is to be both brave and afraid, and that's okay. One of Brené's key messages is that shame loses its power when we speak it. So, she encourages us to speak our shame and not let it hold us back. It's not an easy process, but it's one that can help us live more fully and authentically. So speak out your shame.
 
 
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/thegiftsofimperfection" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    Download pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/49xtDQi" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
