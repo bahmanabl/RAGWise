@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/C4xrFZsnsss/mqdefault.jpg
 youtube: https://www.youtube.com/embed/C4xrFZsnsss
 description: "Learn how to boost your happiness through science-backed habits from Sonja Lyubomirsky’s The How of Happiness."
 keywords: "The How of Happiness summary, Sonja Lyubomirsky book, happiness psychology, how to be happier, science of happiness"
+amazon: "https://amzn.to/3r9Jww2"
+infographic_form_id: "10304546"
+infographic_form_uid: "3abf5e6ca6"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -52,13 +55,3 @@ If you do the math, you’ll find that 40% of our happiness doesn't depend on ou
  
 
 So in summary, only 10 percent of our happiness depends on our circumstances, and genes determine only 50% of our happiness. The remaining 40 percent rests entirely in our hands. We can make ourselves happier by changing what we do and what we think. These are very small simple things that we all can do to boost our long-term happiness.
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3r9Jww2" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
-
