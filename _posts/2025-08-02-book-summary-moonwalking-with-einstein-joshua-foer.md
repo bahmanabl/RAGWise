@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/ZPAqr6RBnC8/mqdefault.jpg
 youtube: https://www.youtube.com/embed/ZPAqr6RBnC8
 description: "Discover how Joshua Foer trained his memory and became a US Memory Champion using powerful visualization techniques."
 keywords: "Moonwalking with Einstein summary, Joshua Foer book, memory palace, memory training, visualization techniques"
+amazon: "https://amzn.to/45nSFzt"
+infographic_form_id: "10299536"
+infographic_form_uid: "8d1d30739a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -55,14 +58,3 @@ There is one technique that all memory champions use, and it is called Memory Pa
  
 So, in summary, memory is a trainable skill, and anyone can improve their memory through deliberate practice and effective techniques. Also, the language of memory is pictures, so to memorize stuff you need to first turn them into pictures. And finally, to be able to remember effectively, you need to link any of those images to specific places in your mind. You can use these in your studies, work, or daily life to improve your memory and remember things easily.
 
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/moonwalkingwitheinstein" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/45nSFzt" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
