@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/ovRH-c1A9LU/mqdefault.jpg
 youtube: https://www.youtube.com/embed/ovRH-c1A9LU
 description: "The Psychology of Winning book summary by Denis Waitley shares mindset shifts that turn losers into winners. Discover the power of goal setting, positive thinking, and personal responsibility to succeed in life."
 keywords: "The Psychology of Winning summary, Denis Waitley, winning mindset, personal development, goal setting, positive thinking, self-motivation, success habits, self-help book summary"
+amazon: "https://amzn.to/3Fp49pT"
+infographic_form_id: "10304725"
+infographic_form_uid: "19f3558ae8"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -53,9 +56,3 @@ You probably know a person who would say: “I’ll just see what happens.” Th
 
 To become a winner you simply need to develop winning habits. Once you have these habits and start practicing them, you’ll find yourself living a more successful and positive life.
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3Fp49pT" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
