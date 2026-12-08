@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/s-wiZJBpqKU/mqdefault.jpg
 youtube: https://www.youtube.com/embed/s-wiZJBpqKU
 description: "Learn Sun Tzu’s timeless wisdom on strategy, leadership, and conflict from The Art of War—lessons that apply far beyond the battlefield."
 keywords: "The Art of War summary, Sun Tzu book, strategy and leadership, business warfare tactics, ancient wisdom for success"
+amazon: "https://amzn.to/3Ddikzh"
+infographic_form_id: "10304422"
+infographic_form_uid: "51c8a1e88c"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
