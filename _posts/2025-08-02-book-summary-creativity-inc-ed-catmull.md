@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/Trc1QDS0c60/mqdefault.jpg
 youtube: https://www.youtube.com/embed/Trc1QDS0c60
 description: "Learn leadership and creativity lessons from Pixar co-founder Ed Catmull in Creativity Inc, a guide to building innovative, resilient teams."
 keywords: "Creativity Inc summary, Ed Catmull book, Pixar leadership, creative culture, innovation in business, creative management"
+amazon: "https://amzn.to/3r72LX6"
+infographic_form_id: "10299266"
+infographic_form_uid: "8babd50009"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -54,13 +57,4 @@ The environment in which we work has a huge effect on creativity. But you see so
 
 So in summary, change and instability should not be avoided and it is necessary for any creative environment. In a creative environment, success depends more on having the right people rather than having great ideas. And by designing the work environment you can help to foster creativity.
 
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3r72LX6" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
