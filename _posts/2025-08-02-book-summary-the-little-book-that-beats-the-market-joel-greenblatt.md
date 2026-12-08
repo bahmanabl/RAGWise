@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/-mskEcCAXgA/mqdefault.jpg
 youtube: https://www.youtube.com/embed/-mskEcCAXgA
 description: "Learn how Joel Greenblatt’s magic formula uses earnings yield and return on capital to consistently beat the stock market. A must-read for DIY investors."
 keywords: "The Little Book That Beats the Market summary, Joel Greenblatt magic formula, earnings yield, return on capital, value investing strategy"
+amazon: "https://amzn.to/3ksNX1D"
+infographic_form_id: "10304606"
+infographic_form_uid: "551d042b48"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -52,18 +55,3 @@ Do you want to make the most of your investment portfolio? Well, the secret is i
 
 <br>
 So, in summary, even though the stock market is the best place to invest money, but relying on financial experts is not the best way to make the most of the stock market. Mr. Market is emotionally unstable and stock prices fluctuate drastically in a short time. You can take advantage of this by relying on the magic formula and looking at the earnings yield and return on capital when making investment decisions.
-
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/littlebookbeatmarket" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3ksNX1D" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
