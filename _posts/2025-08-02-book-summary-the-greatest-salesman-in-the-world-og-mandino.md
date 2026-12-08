@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/G6_GemBV_Oo/mqdefault.jpg
 youtube: https://www.youtube.com/embed/G6_GemBV_Oo
 description: "Discover Og Mandino’s 10 scrolls of success from The Greatest Salesman in the World—powerful habits for life, sales, and personal growth."
 keywords: "The Greatest Salesman in the World summary, Og Mandino book, 10 scrolls of success, personal development, sales mindset"
+amazon: "https://amzn.to/3PKmzrn"
+infographic_form_id: "10304511"
+infographic_form_uid: "031bc88e1f"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -80,15 +83,3 @@ Hafid learns that laughter is a powerful force. It's like a shield that protects
 <br>
  
 So, this book is more than just a sales manual; it's a roadmap to achieving success in life. The lessons in these scrolls will help you excel at sales and reach new heights by becoming a better person on the whole. Whether you're looking to improve your sales skills, find personal growth, or simply enjoy a good read, this book is a must-read that can inspire and transform your life in remarkable ways.
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/greatestsalesman" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3PKmzrn" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
