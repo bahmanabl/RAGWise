@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/aQkbl-hlhrI/mqdefault.jpg
 youtube: https://www.youtube.com/embed/aQkbl-hlhrI
 description: "Learn how to conquer fear, engage your audience, and speak with confidence using Dale Carnegie’s proven public speaking techniques."
 keywords: "The Art of Public Speaking summary, Dale Carnegie book, public speaking tips, overcome fear of speaking, improve communication skills"
+amazon: "https://amzn.to/3XHGOaZ"
+infographic_form_id: "10304406"
+infographic_form_uid: "f19e6cef88"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -53,15 +56,3 @@ Imagine two speakers, each delivering anti-slavery speeches in the old America. 
 <br>
  
 So, in summary, there’s only one way to become an effective public speaker: practice, practice, practice. That said, there are techniques that’ll help you succeed. For starters, avoid monotony by effectively using emphasis. Change the volume and speed of your speech and add dramatic pauses. And try to arouse emotions in your listeners by first arousing them in yourself.
-
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/publicspeaking" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3XHGOaZ" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
