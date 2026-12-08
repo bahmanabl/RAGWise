@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/LPgPATYpEZk/mqdefault.jpg
 youtube: https://www.youtube.com/embed/LPgPATYpEZk
 description: "Explore the 10 instincts that distort our worldview in Hans Rosling’s 'Factfulness.' Learn how to replace fear and bias with facts to see the world more clearly and accurately."
 keywords: "Factfulness summary, Hans Rosling book summary, 10 instincts, gap instinct, negativity instinct, worldview correction, data-driven thinking, media bias, global development trends"
+amazon: "https://amzn.to/3UvSUon"
+infographic_form_id: "10299298"
+infographic_form_uid: "289dcbe415"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -120,16 +123,3 @@ This is our tendency to act swiftly in the face of danger, which served us well 
 <br>
 
 So, in summary, we cannot rely on media to give us an accurate view of the world. We have to be aware of our natural instincts, and realize that even though the world might be bad in some areas but it is getting better. By mastering our instincts, we can see the positive changes and overcome negativity. This helps us to have a more accurate and hopeful view of the world.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/factfulness" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    Download pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/4apDhot" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
