@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/fm79IJRM6jA/mqdefault.jpg
 youtube: https://www.youtube.com/embed/fm79IJRM6jA
 description: "Learn how to build a business that thrives without you. 'Built to Sell' by John Warrillow reveals how to create scalable, sellable companies with standardized offerings, diversified clients, and strong systems."
 keywords: "Built to Sell summary, John Warrillow book, how to build a sellable business, standard service offering, scalable business model, entrepreneurship, small business growth"
+amazon: "https://amzn.to/41AK6k5"
+infographic_form_id: "10299256"
+infographic_form_uid: "b62a989824"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -59,15 +62,3 @@ Once you've picked your special thing to offer, you gotta create a Standard Serv
 
 So, in summary, if you ever want to build your business in the future, you need to make sure it can be run without you. You need to pick one service and only specialize in that. You need to also diversify your customers and don’t rely on any big customers for most of your revenues. And most importantly, you should develop a process for delivering that offering that you can teach to others.
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/builttosell" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/41AK6k5" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
