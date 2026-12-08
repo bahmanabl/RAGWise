@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/8RAlhm-PE3E/mqdefault.jpg
 youtube: https://www.youtube.com/embed/8RAlhm-PE3E
 description: "Explore the psychology of lasting happiness with Jonathan Haidt’s 'The Happiness Hypothesis.' Learn how relationships, adversity, and spiritual connection shape a fulfilling life."
 keywords: "The Happiness Hypothesis summary, Jonathan Haidt happiness, psychology of happiness, adversity and growth, spiritual fulfillment, science of well-being, happiness through relationships"
+amazon: "https://amzn.to/3KkT51W"
+infographic_form_id: "10304528"
+infographic_form_uid: "d5f17936e7"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -55,16 +58,3 @@ No matter how happy you might be, I bet there are times when you think something
 
 So, in summary, by studying happiness, we can design a more fulfilling life. Just make sure don’t fall into the trap of believing that happiness comes from only your thoughts. It turns out that your surroundings, especially your relationship with others play a huge role in happiness. Also, going through hard times can potentially make you happier. And by taking part in the collective experiences of praying or chanting we can satisfy our natural need for the divine and make ourselves happier.
 
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/happinesshypothesis" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3KkT51W" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
