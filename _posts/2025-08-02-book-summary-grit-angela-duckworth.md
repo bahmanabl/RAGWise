@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/SDrL7kP6cXs/mqdefault.jpg
 youtube: https://www.youtube.com/embed/SDrL7kP6cXs
 description: "Discover how grit—passion and perseverance—outweighs talent in Angela Duckworth’s best-selling book, GRIT."
 keywords: "GRIT summary, Angela Duckworth book, passion and perseverance, talent vs effort, psychology of success"
+amazon: "https://amzn.to/3PH2qDJ"
+infographic_form_id: "10299410"
+infographic_form_uid: "e8d936813a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -73,12 +76,4 @@ Fortunately, it’s possible to develop all four assets.
 <br>
  
 So in summary, the secret to outstanding achievement is not talent but grit: a special blend of passion and persistence. And more importantly, it can be developed. Gritty people are able to maintain their determination and motivation over long periods despite experiences with failure and adversity.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3PH2qDJ" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
