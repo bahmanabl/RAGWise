@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/HnEv0YSdFOw/mqdefault.jpg
 youtube: https://www.youtube.com/embed/HnEv0YSdFOw
 description: "Discover how to break free from outdated societal rules, upgrade your mental programming, and unlock your full potential with insights from Vishen Lakhiani’s 'The Code of the Extraordinary Mind.'"
 keywords: "The Code of the Extraordinary Mind summary, Vishen Lakhiani book, break societal rules, upgrade your mindset, unfuckwithable mindset, consciousness engineering, self-development"
+amazon: "https://amzn.to/3mTh52S"
+infographic_form_id: "10304457"
+infographic_form_uid: "96a6941365"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -52,17 +55,3 @@ All extraordinary people have goals. But their motivation for reaching them come
 <br>
  
 So, in summary, anyone can live an extraordinary life. You have the power to rewrite your models of reality and become the extraordinary person you were meant to be. Start by questioning the bullshit rules that society wants us to blindly follow and let go of the ones that are not useful anymore. Work on constantly upgrading your mind’s operating system by consciously adopting the beliefs that work for you. And finally, find your calling in life and make yourself unfuckwithable and independent of the opinions of others.
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/extraordinarymind" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3mTh52S" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
