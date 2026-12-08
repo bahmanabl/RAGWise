@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/0ndnbLvah4g/mqdefault.jpg
 youtube: https://www.youtube.com/embed/0ndnbLvah4g
 description: "The Six Pillars of Self-Esteem book summary by Nathaniel Branden offers a powerful framework to build lasting self-worth. Learn key practices like self-acceptance, integrity, and purpose for personal growth and confidence."
 keywords: "The Six Pillars of Self-Esteem summary, Nathaniel Branden, self-esteem book summary, personal development, self-confidence, self-acceptance, personal growth, self-help psychology"
+amazon: "https://amzn.to/3kpJolV"
+infographic_form_id: "10304762"
+infographic_form_uid: "2f0badac52"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -85,17 +88,3 @@ So to summarize, self-esteem is a fundamental human need that makes us better ab
 
 
  I’ve also prepared a one-page infographic summary of the book, you can download it in the link below. 
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/thesixpillarsofselfesteem" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-
-<p style="text-align: center;">
-  <a href="https://amzn.to/3kpJolV" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
