@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/feQdSeEvW3Y/mqdefault.jpg
 youtube: https://www.youtube.com/embed/feQdSeEvW3Y
 description: "Discover the science of finding lasting love with Duana Welch’s 'Love Factually.' Learn how to ditch harmful dating myths, define must-have traits, and set strong boundaries to build a meaningful relationship."
 keywords: "Love Factually summary, Duana Welch book, dating advice for serious relationships, how to find the one, relationship science, setting boundaries in dating, science of love, modern dating strategy"
+amazon: "https://amzn.to/3USVAMw"
+infographic_form_id: "10299468"
+infographic_form_uid: "8a75104992"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -74,17 +77,3 @@ I had a friend that used to say, “Instead of getting married again, I am going
  
 So here we have it. One lesson I have learned on my journey to find love is that you should never allow someone to be your priority while you are their option. And I have also learned that dating is actually very challenging and not fun at all. Most people when start dating they expect it to be fun and once they get hurt, they go back to being single. But you know what, finding someone that is right for you and sharing your life with them, is worth every effort and hurt. And I hope this video can help you start taking a little bit more action. Because as Duana says “Finding love isn’t a problem you can sit out!”
 
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/lovefactually" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3USVAMw" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
