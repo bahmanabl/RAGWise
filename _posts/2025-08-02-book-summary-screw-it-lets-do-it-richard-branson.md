@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/u1OPhdGYmAo/mqdefault.jpg
 youtube: https://www.youtube.com/embed/u1OPhdGYmAo
 description: "Screw It, Let's Do It book summary by Richard Branson reveals bold life lessons on taking risks, having fun, and chasing dreams. Learn how Branson's fearless mindset led to entrepreneurial success and personal fulfillment."
 keywords: "Screw It Let's Do It summary, Richard Branson, Richard Branson book summary, entrepreneurship, take risks, personal development, business motivation, Virgin Group, success mindset"
+amazon: "https://amzn.to/314ajfQ"
+infographic_form_id: "10304256"
+infographic_form_uid: "7d26b8d48b"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -51,10 +54,3 @@ Branson believes in being bold but not gambling. As a child, Branson knew the pi
 
 <br> 
 And here we have it. I hope you will be inspired to get the most out of your life and to achieve your goals. People will always try to talk you out of ideas and say: ‘It can’t be done,’ but if you have faith in yourself you’ll find you can achieve almost anything.
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/314ajfQ" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
