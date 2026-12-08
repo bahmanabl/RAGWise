@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/mJa-swtSJSg/mqdefault.jpg
 youtube: https://www.youtube.com/embed/mJa-swtSJSg
 description: "Learn how to build wealth step-by-step with Ramit Sethi’s 'I Will Teach You To Be Rich.' From smart credit card use to automated investing and guilt-free spending—this book is your roadmap to financial freedom."
 keywords: "I Will Teach You To Be Rich summary, Ramit Sethi money tips, credit card strategy, how to start investing, Roth IRA and 401(k), conscious spending, personal finance habits"
+amazon: "https://amzn.to/3UlQKHe"
+infographic_form_id: "10299435"
+infographic_form_uid: "e699ff740e"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -54,17 +57,3 @@ Do you remember the last time you felt guilty about buying something but ended u
 
 So, in summary, saving and investing money doesn’t need to be complicated. You can take advantage of credit cards on your journey to wealth. Open an investment account and let your money work for you. And start a conscious spending plan and direct your spending where you want it to go. 
 
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/teachberich" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3UlQKHe" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
