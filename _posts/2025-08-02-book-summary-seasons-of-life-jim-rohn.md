@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/PFMTbGLoPs4/mqdefault.jpg
 youtube: https://www.youtube.com/embed/PFMTbGLoPs4
 description: "Seasons of Life book summary by Jim Rohn teaches timeless life lessons through the metaphor of seasons. Discover how to grow stronger through adversity and prepare for your personal harvest."
 keywords: "Seasons of Life summary, Jim Rohn, personal development, life lessons, self-growth, handle adversity, success mindset, seasonal metaphors, motivational book summary"
+amazon: "https://amzn.to/3Jnraeb"
+infographic_form_id: "10304276"
+infographic_form_uid: "b866b940fe"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -41,12 +44,4 @@ Now here is the last season. It’s called the season of harvest. After a long s
 
 
 I came out of my winter a totally different person. Before, when I faced a difficulty, I used to say, I wish life was easier. I don’t say it anymore. Instead, I say, I wish I was stronger. And that’s the priceless lesson I learned. You cannot change what is going out there, but you can always change yourself. You can make yourself stronger and wiser. This is not gonna be easy, but believe me, it will be worth it. If you change yourself, everything in your life will change for you. I never wish to go back to my old self. And if I can do this, anyone of you can do this.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3Jnraeb" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
