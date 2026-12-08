@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/9PJc3beKQdc/mqdefault.jpg
 youtube: https://www.youtube.com/embed/9PJc3beKQdc
 description: "The Story Factor book summary by Annette Simmons explores how storytelling can influence, persuade, and connect. Learn why stories resonate more than facts and how to harness their power in everyday communication."
 keywords: "The Story Factor summary, Annette Simmons, storytelling book summary, persuasive communication, influence through stories, story thinking, leadership storytelling, personal development"
+amazon: "https://amzn.to/3ffP4LE"
+infographic_form_id: "10304781"
+infographic_form_uid: "06c118289d"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -54,10 +57,3 @@ Our society usually values critical thinking. In school, on the job, that’s wh
  
 
 Storytelling is a far more powerful way of influencing people than pointing out the facts and figures. Stories can help you reach any audience and inspire them to take action. In fact, storytelling is so powerful that once you become a storyteller, you have a great responsibility to tell stories that improve the lives of those around you. 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3ffP4LE" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
