@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/UwrZZzTGWbI/mqdefault.jpg
 youtube: https://www.youtube.com/embed/UwrZZzTGWbI
 description: "Learn the presentation strategies that made Steve Jobs a master communicator—from storytelling and emotional hooks to the rule of three."
 keywords: "The Presentation Secrets of Steve Jobs summary, Steve Jobs presentation tips, public speaking, wow moments, presentation techniques"
+amazon: "https://amzn.to/3XHGOaZ"
+infographic_form_id: "10304686"
+infographic_form_uid: "6dcfac8184"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -52,16 +55,3 @@ To make your presentation really stand out, you need to add an emotional touch. 
 
 So, in summary, To present as impressively as Steve Jobs, make your presentation as easy as possible for the audience to understand and remember. Start by showing people how you can solve their problems. Use the rule of three and add an emotional touch to make your presentation stand out.
 
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/presentationskills" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3XHGOaZ" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
