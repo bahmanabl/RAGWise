@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/5U29wc9MHI8/mqdefault.jpg
 youtube: https://www.youtube.com/embed/5U29wc9MHI8
 description: "Discover how faith and a positive mindset can transform your life in Norman Vincent Peale’s The Power of Positive Thinking."
 keywords: "The Power of Positive Thinking summary, Norman Vincent Peale book, positive thinking habits, power of faith, mindset and success"
+amazon: "https://amzn.to/3HypBuC"
+infographic_form_id: "10304644"
+infographic_form_uid: "b662a918ae"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -53,16 +56,6 @@ The mind and the body are very related. Like when you experience stress, it can 
  
 So, in summary, no matter how big your problems are, they can be overcome by the power of positive thinking. By getting rid of worrying and focusing on positive outcomes, you can almost face any problems. And faith in a higher power usually helps us in our quest for positive thinking. 
 
-
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/positivethinking" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
 <p style="text-align: center;">
   <a href="https://amzn.to/3HypBuC" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
     This book on Amazon
