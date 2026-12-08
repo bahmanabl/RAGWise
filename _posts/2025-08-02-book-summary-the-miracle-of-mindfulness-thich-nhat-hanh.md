@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/8aNdsAL6Iec/mqdefault.jpg
 youtube: https://www.youtube.com/embed/8aNdsAL6Iec
 description: "The Miracle of Mindfulness book summary by Thich Nhat Hanh shares practical Buddhist wisdom on living fully in the present moment. Discover how mindful breathing and awareness lead to peace, joy, and inner calm."
 keywords: "The Miracle of Mindfulness summary, Thich Nhat Hanh, mindfulness book summary, mindful living, meditation, present moment, Buddhist teachings, spiritual growth, inner peace"
+amazon: "https://amzn.to/3zC89B4"
+infographic_form_id: "10304624"
+infographic_form_uid: "caeef2dd06"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -53,9 +56,4 @@ We usually see the things in the world as separate from each other but a Buddhis
 <br>
  
 So in summary, when we are mindful, and deeply in touch with the present moment, our understanding of what is going on deepens, and we begin to be filled with acceptance, joy, peace, and love. Each moment of our lives no matter how small like washing the dishes is an opportunity to work toward self-understanding and peacefulness. 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3zC89B4" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
+
