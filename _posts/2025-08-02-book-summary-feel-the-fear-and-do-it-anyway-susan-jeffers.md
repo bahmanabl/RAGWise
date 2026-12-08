@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/ZfqBKV0dUmI/mqdefault.jpg
 youtube: https://www.youtube.com/embed/ZfqBKV0dUmI
 description: "Feel the Fear and Do It Anyway book summary by Susan Jeffers reveals how to face fear, build confidence, and take action despite uncertainty. Learn to handle life’s challenges with courage and trust in yourself."
 keywords: "Feel the Fear and Do It Anyway summary, Susan Jeffers, overcome fear, confidence building, personal growth, fear management, self-help book summary, emotional resilience, personal development"
+amazon: "https://amzn.to/3nx93Km"
+infographic_form_id: "10299310"
+infographic_form_uid: "efa10e31d3"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -55,14 +58,3 @@ It’s less scary to push through fear than to constantly feel crippled and worr
  
 
 So in summary, Fear will never go away and all you have to do to diminish the fear is to develop more trust in your ability to handle whatever comes your way!  Facing our fears, no matter how hard, is better than avoiding them and feeling helpless. 
-
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3nx93Km" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
-
