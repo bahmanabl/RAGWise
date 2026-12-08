@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/5Syt8TdBqpg/mqdefault.jpg
 youtube: https://www.youtube.com/embed/5Syt8TdBqpg
 description: "Learn Peter Lynch’s simple investing philosophy from One Up On Wall Street—spot everyday opportunities, avoid hype stocks, and grow your wealth long-term."
 keywords: "One Up On Wall Street summary, Peter Lynch investing, stock market strategy, how to invest, beginner investing tips"
+amazon: "https://amzn.to/3PG6mEF"
+infographic_form_id: "10304217"
+infographic_form_uid: "281fb38afc"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -51,15 +54,4 @@ By investing in the stock market, you can expect to gain between 12-15 percent a
 <br>
  
 So in summary, investing is not a complex task. Just look around you in your daily life and I bet you can find something that is becoming popular. But make sure to avoid those hype stocks that you see on Youtube. Also, diversify your portfolio and never miss the market crashes to buy good companies. 
-
-
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3PG6mEF" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
