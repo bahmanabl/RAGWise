@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/Odo98wNgiN0/mqdefault.jpg
 youtube: https://www.youtube.com/embed/Odo98wNgiN0
 description: "Discover why emotional intelligence (EQ) matters more than IQ for success, according to Daniel Goleman. Learn how to manage emotions, boost empathy, and develop EQ for personal and professional growth."
 keywords: "Emotional Intelligence summary, Daniel Goleman book, EQ vs IQ, improve emotional intelligence, psychology of success, manage emotions, self-awareness"
+amazon: "https://amzn.to/3GVEeIJ"
+infographic_form_id: "10299283"
+infographic_form_uid: "c85ef25f51"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -71,14 +74,3 @@ To boost your positivity, think like this: Your wins and fails are in your hands
 So, in summary, emotional intelligence is about understanding and managing emotions. First, you need to know that emotions are like your internal GPs, they will guide you in the right direction as long as you keep them in control. Also, Emotional Intelligence is a much better predictor of success than simply having a higher IQ. And most importantly, Emotional Intelligence is not fixed, and you can improve them throughout your life.
 
 
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/emotionalintelligence" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3GVEeIJ" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
