@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/ztJEGdUNp8E/mqdefault.jpg
 youtube: https://www.youtube.com/embed/ztJEGdUNp8E
 description: "Master the 7 resilience skills from *The Resilience Factor* by Karen Reivich and Andrew Shatté. Learn to handle adversity, manage emotions, and build lasting mental strength with practical psychology-based strategies."
 keywords: "The Resilience Factor summary, Karen Reivich, Andrew Shatté, resilience skills, self-help psychology, stress management, emotional intelligence, adversity, personal development book summary"
+amazon: "https://amzn.to/3kpJolV"
+infographic_form_id: "10304734"
+infographic_form_uid: "35de2a4349"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -134,14 +137,4 @@ You don’t need to use every skill every day to see improvement in your resilie
  
 
  I’ve made a one-page infographic summary of the book Click the link below and I’ll be happy to send it to you. 
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/resiliencefactor" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3kpJolV" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
+
