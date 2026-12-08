@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/iRvp3DKBnzY/mqdefault.jpg
 youtube: https://www.youtube.com/embed/iRvp3DKBnzY
 description: "Discover the strengths of introverts and how they thrive in an extroverted world, based on Susan Cain’s Quiet."
 keywords: "Quiet summary, Susan Cain book, power of introverts, introvert vs extrovert, psychology of personality"
+amazon: "https://amzn.to/40G2MxZ"
+infographic_form_id: "10304232"
+infographic_form_uid: "6be2800e6a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
