@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/2NXPPY8Nt8E/mqdefault.jpg
 youtube: https://www.youtube.com/embed/2NXPPY8Nt8E
 description: "Discover the 5 Laws of Stratospheric Success from Bob Burg’s 'The Go-Giver.' Learn how generosity, authenticity, and value creation can lead to lasting success and fulfillment in business and life."
 keywords: "The Go-Giver summary, Bob Burg book, 5 laws of stratospheric success, business parable, generosity and success, value creation, personal development, giving mindset"
+amazon: "https://amzn.to/3GSzNOV"
+infographic_form_id: "10304493"
+infographic_form_uid: "08789f749a"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -78,15 +81,3 @@ He discovers that success is not a solitary pursuit, but a collective effort tha
 
 Through Joe's journey, "The Go-Giver" emphasizes that a life of true abundance and fulfillment is not about accumulating wealth, but about living with purpose and enriching the lives of others. It reminds us that success is not measured solely by what we gain, but also by what we give, and how we impact the world around us. This uplifting tale serves as a timeless reminder that the path to success is paved with kindness, generosity, and genuine care for others.
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/gogiver" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3GSzNOV" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
