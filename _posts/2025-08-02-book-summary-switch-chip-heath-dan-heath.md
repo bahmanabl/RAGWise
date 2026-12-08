@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/Y_iQOJ0l7sk/mqdefault.jpg
 youtube: https://www.youtube.com/embed/Y_iQOJ0l7sk
 description: "Switch book summary by Chip and Dan Heath reveals a powerful framework for achieving lasting behavior change. Learn how to align logic, emotion, and environment to successfully direct change in personal and professional life."
 keywords: "Switch summary, Switch book summary, Chip Heath, Dan Heath, behavior change, personal development, psychology book summary, direct the rider, motivate the elephant, shape the path"
+amazon: "https://amzn.to/3ufftA2"
+infographic_form_id: "10304361"
+infographic_form_uid: "56ada077cb"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -134,16 +137,3 @@ So to summarize, implementing change is like riding an elephant. You must appeal
 
 
 I’ve made a one-page infographic summary of the book, click the link below and I’ll be happy to send it to you.
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/switch" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-
-<p style="text-align: center;">
-  <a href="https://amzn.to/3ufftA2" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
