@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/uDdR1RQ6JJE/mqdefault.jpg
 youtube: https://www.youtube.com/embed/uDdR1RQ6JJE
 description: "Master the art of negotiation with insights from Roger Fisher’s 'Getting to Yes.' Learn how to avoid positional bargaining, separate people from problems, and generate win-win solutions in any negotiation."
 keywords: "Getting to Yes summary, Roger Fisher negotiation book, principled negotiation, win-win negotiation techniques, negotiation skills improvement, Harvard negotiation project, conflict resolution strategies"
+amazon: "https://amzn.to/3zYAnXU"
+infographic_form_id: "10299361"
+infographic_form_uid: "3521649090"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -52,18 +55,3 @@ When negotiating, it's important to remember that a one-sided solution is likely
 
 <br>
 So, in summary, not every conflict has to end in a zero-sum game. To get the best results in negotiations, avoid trench warfare and try to get to the root of everyone's needs and desires. Don't make it personal and attack the person you're negotiating with, instead focus on solving the issue at hand. And before you start finding solutions, make sure to come up with as many options as possible.
-
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/gettingtoyes" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3zYAnXU" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
