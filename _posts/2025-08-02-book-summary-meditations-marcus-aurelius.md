@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/z7nIn6AgBEU/mqdefault.jpg
 youtube: https://www.youtube.com/embed/z7nIn6AgBEU
 description: "Discover key Stoic lessons from Marcus Aurelius’ Meditations on controlling emotions, embracing reason, and finding peace in hardship."
 keywords: "Meditations summary, Marcus Aurelius book, Stoic philosophy, ancient wisdom, emotional control, Roman emperor wisdom"
+amazon: "https://amzn.to/3Hki2HM"
+infographic_form_id: "10299527"
+infographic_form_uid: "3709011377"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -54,12 +57,4 @@ Ancient Rome was full of dangers, especially for an emperor. Marcus Aurelius los
 <br>
  
 So in summary, Marcus Aurelius, the great Roman Emperor believed that the universe and life are governed by a force that orders the world. And that all things happen for a reason. Therefore, there is no reason to fear death, complain, and suffer, as each is part of a greater, flawless plan.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3Hki2HM" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
