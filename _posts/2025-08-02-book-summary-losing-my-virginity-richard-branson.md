@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/dgkwxnJrRO4/mqdefault.jpg
 youtube: https://www.youtube.com/embed/dgkwxnJrRO4
 description: "Explore Richard Branson’s bold lessons in business, risk-taking, and creativity from his autobiography Losing My Virginity."
 keywords: "Losing My Virginity summary, Richard Branson book, entrepreneur mindset, Virgin Group success, business autobiography"
+amazon: "https://amzn.to/3LRO7tY"
+infographic_form_id: "10299461"
+infographic_form_uid: "96ef26d4b5"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -57,15 +60,3 @@ Richard Branson’s secret to success is his ability to turn difficult situation
  
 So, in summary, no matter what your upbringing might look like, you can achieve massive success, and not only that, you can have fun while making a fortune. Just make sure to always be on the lookout for the next opportunity and don’t let them pass by you. See challenges as opportunities for growth and every single day practice your creativity muscle.
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/losingmyvirginity" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3LRO7tY" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
