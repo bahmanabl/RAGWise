@@ -45,6 +45,7 @@
 
       <nav class="nav-links">
         <a href="{{ '/' | relative_url }}">Home</a>
+        <a href="{{ '/books/' | relative_url }}"{% if page.url == '/books/' %} aria-current="page"{% endif %}>Books</a>
         <a href="{{ '/about/' | relative_url }}">About</a>
         <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
       </nav>
@@ -63,6 +64,7 @@
     <p class="footer-title">{{ site.title }}</p>
     <p class="footer-tagline">Read and Grow Wise</p>
     <nav class="footer-links" aria-label="Footer navigation">
+      <a href="{{ '/books/' | relative_url }}"{% if page.url == '/books/' %} aria-current="page"{% endif %}>Books</a>
       <a href="{{ '/about/' | relative_url }}">About</a>
       <a href="https://www.youtube.com/@RAGWise" target="_blank" rel="noopener noreferrer">YouTube</a>
       <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
