@@ -34,10 +34,12 @@ image: "https://www.readandgrowwise.com/assets/books/the-visual-library-of-wisdo
 
       <div class="ragwise-book-purchase">
         <p class="ragwise-book-price">$19.99 <span>USD &middot; One-time purchase</span></p>
-        <!-- Kit's own commerce script handles the purchase modal. Keep data-commerce. -->
+
+        <!-- Kit embedded modal with direct checkout. -->
         <a class="convertkit-button ragwise-buy-button"
-           href="https://summary.readandgrowwise.com/products/the-visual-library-of-wisdom-copy"
+           href="https://summary.readandgrowwise.com/products/the-visual-library-of-wisdom-copy?step=checkout"
            data-commerce>Buy Digital Book</a>
+
         <p class="ragwise-book-note">Interactive PDF &middot; Instant digital download<br>Secure checkout and delivery powered by Kit</p>
       </div>
     </div>
@@ -234,7 +236,13 @@ image: "https://www.readandgrowwise.com/assets/books/the-visual-library-of-wisdo
       gap: 22px;
       padding: 18px;
     }
-    #ragwise-books .ragwise-book-cover { width: 100%; max-width: 320px; margin: auto; }
-    #ragwise-books .ragwise-book-details h2 { font-size: 1.6rem; }
+    #ragwise-books .ragwise-book-cover {
+      width: 100%;
+      max-width: 320px;
+      margin: auto;
+    }
+    #ragwise-books .ragwise-book-details h2 {
+      font-size: 1.6rem;
+    }
   }
 </style>
