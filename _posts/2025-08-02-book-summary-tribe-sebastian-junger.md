@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/otrtgIlLYJg/mqdefault.jpg
 youtube: https://www.youtube.com/embed/otrtgIlLYJg
 description: "Tribe book summary by Sebastian Junger reveals why human happiness depends on belonging, community, and shared struggle. Learn how modern life contrasts with our tribal roots."
 keywords: "Tribe summary, Tribe book summary, Sebastian Junger, human connection, tribal living, community, loneliness, modern society, war and disaster, social bonds"
+amazon: "https://amzn.to/3rn2Txu"
+infographic_form_id: "10304844"
+infographic_form_uid: "4ed02dfd08"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -54,9 +57,3 @@ If you look at societies when they face a natural disaster, you’d see that peo
  
 So in summary, in societies that honor individualism, many suffer from loneliness and isolation. Surprisingly at the times of war and natural disaster, people come together and forget their differences. That’s because extreme events simplify life and revive the social bond. To have a happier and more peaceful life, we need to find ways of creating a sense of tribal belonging in times of peace. 
 
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3rn2Txu" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
