@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/MM5L_f5sGQk/mqdefault.jpg
 youtube: https://www.youtube.com/embed/MM5L_f5sGQk
 description: "Explore key lessons from Jay Shetty’s Think Like a Monk and learn how to live with purpose, clarity, and peace in a noisy world."
 keywords: "Think Like a Monk summary, Jay Shetty book, mindfulness, find your purpose, modern monk mindset, spiritual growth"
+amazon: "https://amzn.to/3ExiLVn"
+infographic_form_id: "10304824"
+infographic_form_uid: "4847e0e01d"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -60,13 +63,4 @@ This doesn’t mean “achieve less,” or “be less ambitious.” It just mean
 <br>
  
 So in summary, this book offers excellent advice that is highly practical and relevant to our modern society. Thinking like a monk is not easy but it is worth it. As long as you find your identity in the right areas, think positively, and treat your loved ones well, you will start to think like a monk.
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3ExiLVn" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
