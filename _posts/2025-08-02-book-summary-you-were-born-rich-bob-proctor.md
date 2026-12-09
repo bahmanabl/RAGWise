@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/NjaGuEHHUg4/mqdefault.jpg
 youtube: https://www.youtube.com/embed/NjaGuEHHUg4
 description: "You Were Born Rich book summary by Bob Proctor reveals how to unlock abundance through mindset, subconscious programming, and repetition. Learn how to transform your life from the inside out."
 keywords: "You Were Born Rich summary, Bob Proctor, personal development, mindset shift, subconscious mind, law of attraction, success habits, wealth mindset, self-help book summary"
+amazon: "https://amzn.to/3PczPoo"
+infographic_form_id: "10304938"
+infographic_form_uid: "e1adb05957"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -33,11 +36,4 @@ When I first heard bob speaking, I was literally in one of the darkest times of 
 
 You have all it takes to have a rich and fulfilling life. You have the mental faculties and the power flows to you. It’s just a matter of learning how to direct it. Just build in your mind, a picture of exactly how you want to live, what kind of person you want to be, how much money you want to have. Do this over and over again and get emotionally involved with that picture. And you’ll see the results will come to you. That’s exactly the way it works, abundance is our birthright. There isn’t anyone better than you, we’re all the same. The difference is in our results. Change your results by changing your mind. So basic, so simple. Now if you’re gonna change, you know there is only one time to do it, right now, right now.
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3PczPoo" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
 
