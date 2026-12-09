@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/wBcuTtHiFio/mqdefault.jpg
 youtube: https://www.youtube.com/embed/wBcuTtHiFio
 description: "Learn how to invest with confidence and avoid losses using Tony Robbins’ strategies from Unshakeable—featuring index funds, risk control, and investor discipline."
 keywords: "Unshakeable summary, Tony Robbins investing book, index fund strategy, safe investing tips, long-term wealth building"
+amazon: "https://amzn.to/3XpQkQd"
+infographic_form_id: "10304862"
+infographic_form_uid: "5690108fc1"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -56,17 +59,3 @@ The human brain hinders our ability to make rational investment decisions becaus
 
 So in summary, financial success is within your reach – no matter what job you have or how much money you make. With the right knowledge and an action plan in place, anyone can make good investments. Just make sure to have a checklist that prevents you from being reactive to the short changes in the market and focus on minimizing the losses. It turns out that investing in an Index fund has all the criteria and is the best option for long-term investing.
 
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/unshakeable" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3XpQkQd" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
