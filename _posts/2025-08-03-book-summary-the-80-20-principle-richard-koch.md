@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/AbDgGJ1nJig/mqdefault.jpg
 youtube: https://www.youtube.com/embed/AbDgGJ1nJig
 description: "Unlock the secrets of efficiency with Richard Koch’s 'The 80/20 Principle'. Learn how focusing on the vital 20% can boost productivity, happiness, and success in work and life."
 keywords: "The 80/20 Principle, Richard Koch, The 80/20 Principle summary, productivity tips, Pareto principle, time management, focus strategies, life optimization"
+amazon: "https://amzn.to/3IYk84I"
+infographic_form_id: "10304996"
+infographic_form_uid: "d87cf829dd"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -59,15 +62,3 @@ So there you have it! The 80/20 Principle isn’t just a work hack; it’s a lif
 
 If you want the infographic summary of the book, just click the link below, and I’ll be happy to send it to you. 
 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/8020principle" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3IYk84I" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
