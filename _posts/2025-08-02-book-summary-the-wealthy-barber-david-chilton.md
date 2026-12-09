@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/NH57grvSHdk/mqdefault.jpg
 youtube: https://www.youtube.com/embed/NH57grvSHdk
 description: "The Wealthy Barber book summary by David Chilton offers simple, practical financial advice on saving, minimizing taxes, and planning for retirement. A must-read guide for building long-term wealth and financial security."
 keywords: "The Wealthy Barber summary, David Chilton, personal finance book summary, financial planning, save money, retirement planning, tax savings, money management, budgeting tips"
+amazon: "https://amzn.to/3FC26hG"
+infographic_form_id: "10304793"
+infographic_form_uid: "922925f14c"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -52,10 +55,3 @@ Don't plan on Social Security bailing you out. Although it's unlikely to be phas
 
 <br> 
 There you have it. Some important lessons on how to take control of your financial life. We know saving 10 percent of your income isn’t really enough to become wealthy and retire early, but it’s a good place to start. 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3FC26hG" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
