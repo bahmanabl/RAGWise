@@ -1,0 +1,240 @@
+---
+layout: default
+title: Books
+permalink: /books/
+description: "Discover The Visual Library of Wisdom: 127 illustrated book summaries in a 143-page interactive PDF by Bahman Abolhassani."
+image: "https://www.readandgrowwise.com/assets/books/the-visual-library-of-wisdom-cover.webp"
+---
+
+<section id="ragwise-books" aria-labelledby="ragwise-books-title">
+  <header class="ragwise-books-heading">
+    <h1 id="ragwise-books-title">Books</h1>
+    <p>Visual companions for lifelong learning.</p>
+  </header>
+
+  <article class="ragwise-book-card" aria-labelledby="visual-library-title">
+    <div class="ragwise-book-cover">
+      <img src="{{ '/assets/books/the-visual-library-of-wisdom-cover.webp' | relative_url }}"
+           alt="The Visual Library of Wisdom, 127 Illustrated Book Summaries, by Bahman Abolhassani"
+           width="1024" height="1536" fetchpriority="high">
+    </div>
+
+    <div class="ragwise-book-details">
+      <p class="ragwise-book-collection">The RAGWise Collection</p>
+      <h2 id="visual-library-title">The Visual Library of Wisdom</h2>
+      <p class="ragwise-book-author">Summarized and compiled by Bahman Abolhassani</p>
+      <p class="ragwise-book-description">Discover 127 influential books through beautifully illustrated, single-page infographic summaries. Explore valuable ideas across eight areas of life, from personal growth and productivity to psychology, relationships, money, business, spirituality, and philosophy.</p>
+      <p class="ragwise-book-description">With full-color illustrations, concise explanations, and interactive navigation, this collection makes learning accessible, engaging, and easy to revisit.</p>
+
+      <dl class="ragwise-book-stats" aria-label="Book at a glance">
+        <div><dt>Book summaries</dt><dd>127</dd></div>
+        <div><dt>Full-color pages</dt><dd>143</dd></div>
+        <div><dt>Chapters</dt><dd>8</dd></div>
+      </dl>
+
+      <div class="ragwise-book-purchase">
+        <p class="ragwise-book-price">$19.99 <span>USD &middot; One-time purchase</span></p>
+        <!-- Kit's own commerce script handles the purchase modal. Keep data-commerce. -->
+        <a class="convertkit-button ragwise-buy-button"
+           href="https://summary.readandgrowwise.com/products/the-visual-library-of-wisdom-copy"
+           data-commerce>Buy Digital Book</a>
+        <p class="ragwise-book-note">Interactive PDF &middot; Instant digital download<br>Secure checkout and delivery powered by Kit</p>
+      </div>
+    </div>
+  </article>
+  <p class="ragwise-book-tagline">127 books. 8 chapters. One visual library.</p>
+</section>
+
+<script src="https://summary.readandgrowwise.com/commerce.js" async defer></script>
+
+<style>
+  /* Page-specific styles, based on the existing Subscribe page. */
+  #ragwise-books,
+  #ragwise-books * { box-sizing: border-box; }
+
+  #ragwise-books {
+    width: 100%;
+    max-width: 920px;
+    margin: 20px auto 0;
+    font-family: inherit;
+    color: #111;
+    line-height: 1.5;
+  }
+
+  #ragwise-books .ragwise-books-heading {
+    margin: 0 auto 22px;
+    text-align: center;
+  }
+
+  #ragwise-books .ragwise-books-heading h1 {
+    margin: 0 0 5px;
+    font-size: 1.8rem;
+    line-height: 1.4;
+  }
+
+  #ragwise-books .ragwise-books-heading p {
+    margin: 0;
+    font-size: 1rem;
+    color: #555;
+  }
+
+  #ragwise-books .ragwise-book-card {
+    display: grid;
+    grid-template-columns: minmax(0, .85fr) minmax(0, 1.3fr);
+    align-items: center;
+    gap: 30px;
+    padding: 26px;
+    background: #fff;
+    border: 1px solid #dce7dc;
+    border-radius: 16px;
+    box-shadow: 0 2px 8px rgba(0,0,0,.04);
+  }
+
+  #ragwise-books .ragwise-book-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 1px solid #e4e0d5;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,.08);
+  }
+
+  #ragwise-books .ragwise-book-details { min-width: 0; }
+
+  #ragwise-books .ragwise-book-collection {
+    margin: 0 0 7px;
+    color: #166534;
+    font-size: .8rem;
+    font-weight: 600;
+    letter-spacing: .045em;
+    text-transform: uppercase;
+  }
+
+  #ragwise-books .ragwise-book-details h2 {
+    margin: 0 0 7px;
+    color: #111;
+    font-size: clamp(1.5rem, 3vw, 2rem);
+    line-height: 1.2;
+    font-weight: 700;
+  }
+
+  #ragwise-books .ragwise-book-author {
+    margin: 0 0 18px;
+    font-size: .9rem;
+    color: #555;
+  }
+
+  #ragwise-books .ragwise-book-description {
+    margin: 0 0 12px;
+    color: #444;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  #ragwise-books .ragwise-book-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    margin: 20px 0;
+    padding: 12px 0;
+    border-top: 1px solid #dce7dc;
+    border-bottom: 1px solid #dce7dc;
+    text-align: center;
+  }
+
+  #ragwise-books .ragwise-book-stats div {
+    display: flex;
+    flex-direction: column-reverse;
+    justify-content: center;
+    padding: 0 5px;
+  }
+
+  #ragwise-books .ragwise-book-stats div + div {
+    border-left: 1px solid #dce7dc;
+  }
+
+  #ragwise-books .ragwise-book-stats dt {
+    color: #555;
+    font-size: .78rem;
+    line-height: 1.35;
+  }
+
+  #ragwise-books .ragwise-book-stats dd {
+    margin: 0 0 3px;
+    color: #166534;
+    font-weight: 700;
+    font-size: 1.65rem;
+    line-height: 1.2;
+  }
+
+  #ragwise-books .ragwise-book-price {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+    align-items: baseline;
+    margin: 0 0 12px;
+    font-size: 1.85rem;
+    font-weight: 700;
+    line-height: 1.25;
+  }
+
+  #ragwise-books .ragwise-book-price span {
+    color: #555;
+    font-size: .82rem;
+    font-weight: 400;
+  }
+
+  #ragwise-books a.ragwise-buy-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 50px;
+    padding: 11px 16px;
+    border: 0;
+    border-radius: 8px !important;
+    background: #15803d !important;
+    color: #fff !important;
+    font: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  #ragwise-books a.ragwise-buy-button:hover {
+    background: #166534 !important;
+  }
+
+  #ragwise-books a.ragwise-buy-button:focus-visible {
+    outline: 2px solid #0000FF;
+    outline-offset: 3px;
+  }
+
+  #ragwise-books .ragwise-book-note {
+    margin: 10px 0 0;
+    text-align: center;
+    color: #666;
+    font-size: .82rem;
+    line-height: 1.5;
+  }
+
+  #ragwise-books .ragwise-book-tagline {
+    margin: 18px 0 0;
+    text-align: center;
+    color: #166534;
+    font-weight: 600;
+    font-size: 1rem;
+  }
+
+  @media (max-width: 700px) {
+    #ragwise-books { margin-top: 12px; }
+    #ragwise-books .ragwise-book-card {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 22px;
+      padding: 18px;
+    }
+    #ragwise-books .ragwise-book-cover { width: 100%; max-width: 320px; margin: auto; }
+    #ragwise-books .ragwise-book-details h2 { font-size: 1.6rem; }
+  }
+</style>
