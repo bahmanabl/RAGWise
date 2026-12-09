@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/OfUuzeonz5U/mqdefault.jpg
 youtube: https://www.youtube.com/embed/OfUuzeonz5U
 description: "Discover Peter Thiel’s blueprint for startup success: avoid competition, build a monopoly, and answer 7 critical questions before launching your business."
 keywords: "Zero to One summary, Peter Thiel startup advice, how to build a monopoly, startup success secrets, critical questions for startups"
+amazon: "https://amzn.to/3rhqOm5"
+infographic_form_id: "10304988"
+infographic_form_uid: "e727bc65f3"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -69,16 +72,3 @@ So, companies like Tesla succeeded because they had answers to these questions, 
  
 So, in summary, when a startup succeeds it’s not because they had good luck. It’s because they focus on a smaller market and become a monopoly there, instead of entering the big market and competing with others. They gather the right people and build the company upon a good culture as their solid foundation. They also have very good answers to the 7 critical questions even before starting their business.
 
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/zerotoone" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    One Page Infographic Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3rhqOm5" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
