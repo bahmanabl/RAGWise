@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/S7lYnyJGESc/mqdefault.jpg
 youtube: https://www.youtube.com/embed/S7lYnyJGESc
 description: "Zen Mind, Beginner’s Mind book summary by Shunryu Suzuki reveals timeless Zen teachings on mindfulness, non-attachment, and inner peace. Learn how to live fully in the present without chasing external outcomes."
 keywords: "Zen Mind Beginner's Mind summary, Shunryu Suzuki, Zen book summary, mindfulness, meditation, spiritual growth, non-attachment, beginner’s mind, present moment, spirituality"
+amazon: "https://amzn.to/3yZKHxz"
+infographic_form_id: "10304977"
+infographic_form_uid: "14d87ce576"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -52,10 +55,3 @@ In our societies usually we value the people who succeed. But in Zen, they have 
 <br>
  
 So in summary, Zen practice is not about achieving something. Rather, it’s simply to bring awareness to our breathing. Let go of the tendency to control the process or the outcome. Be fully present in the practice and master the practice without obsessing about the results. 
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3yZKHxz" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
