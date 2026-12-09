@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/xeg0Mk9EX2g/mqdefault.jpg
 youtube: https://www.youtube.com/embed/xeg0Mk9EX2g
 description: "Discover the key insights from 'Who Not How' by Dan Sullivan and Dr. Benjamin Hardy. Learn how shifting from 'How can I do this?' to 'Who can help me?' can unlock productivity, success, and personal fulfillment."
 keywords: "Who Not How summary, Dan Sullivan book summary, Benjamin Hardy, delegation and success, build strong teams, collaboration over competition, productivity mindset, business growth strategies"
+amazon: "https://link.amazon/B0aPp2Qr0"
+infographic_form_id: "10304926"
+infographic_form_uid: "ab4cf46892"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -52,11 +55,3 @@ The authors suggest that collaboration is key to achieving success in today's wo
 
 <br>
 So, in summary, "Who Not How" is a powerful book that provides a new approach to problem-solving and achieving success. By shifting from a "How" mindset to a "Who" mindset, we can tap into the expertise and knowledge of others to achieve better outcomes in less time. By focusing on your unique abilities, building a strong team, and embracing collaboration, you can achieve greater success and fulfillment in your life.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://bit.ly/3Kt0Now" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
