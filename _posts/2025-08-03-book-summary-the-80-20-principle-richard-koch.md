@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "80/20 Principle Summary:  Peter Drucker Tips on Boosting Productivity"
+title: "The 80/20 Principle Summary – Richard Koch’s Tips on Boosting Productivity"
 date: 2025-08-03
 category: personal-development
 image: https://img.youtube.com/vi/AbDgGJ1nJig/mqdefault.jpg
