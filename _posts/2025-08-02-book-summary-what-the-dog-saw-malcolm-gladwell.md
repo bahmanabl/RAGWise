@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/5g9wN98d24c/mqdefault.jpg
 youtube: https://www.youtube.com/embed/5g9wN98d24c
 description: "Explore the key insights from Malcolm Gladwell’s 'What the Dog Saw,' a collection of thought-provoking essays on questioning assumptions, learning from failure, and seeing issues from multiple perspectives."
 keywords: "What the Dog Saw summary, Malcolm Gladwell book summary, psychology essays, questioning assumptions, learning from failure, multiple perspectives, New Yorker essays, critical thinking"
+amazon: "https://amzn.to/496NNRD"
+infographic_form_id: "10304876"
+infographic_form_uid: "48c0d10f7c"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -56,16 +59,3 @@ Malcolm argues that issues, even the ones that look simple, might be actually ve
 <br> 
 
 So in summary, Malcolm Gladwell encourages us to do critical thinking. He says that it is important to question assumptions and conventional wisdom. Also, for meaningful growth, you need to examine your failures and learn from them. And finally, there are always multiple perspectives you can look at one issue, and you shouldn’t limit yourself to just one.
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/whatthedogsaw" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    Download pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/496NNRD" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
