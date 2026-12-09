@@ -9,7 +9,6 @@ image: "https://www.readandgrowwise.com/assets/books/the-visual-library-of-wisdo
 <section id="ragwise-books" aria-labelledby="ragwise-books-title">
   <header class="ragwise-books-heading">
     <h1 id="ragwise-books-title">Books</h1>
-    <p>Visual companions for lifelong learning.</p>
   </header>
 
   <article class="ragwise-book-card" aria-labelledby="visual-library-title">
@@ -22,13 +21,17 @@ image: "https://www.readandgrowwise.com/assets/books/the-visual-library-of-wisdo
     <div class="ragwise-book-details">
       <p class="ragwise-book-collection">The RAGWise Collection</p>
       <h2 id="visual-library-title">The Visual Library of Wisdom</h2>
-      <p class="ragwise-book-author">Summarized and compiled by Bahman Abolhassani</p>
-      <p class="ragwise-book-description">Discover 127 influential books through beautifully illustrated, single-page infographic summaries. Explore valuable ideas across eight areas of life, from personal growth and productivity to psychology, relationships, money, business, spirituality, and philosophy.</p>
-      <p class="ragwise-book-description">With full-color illustrations, concise explanations, and interactive navigation, this collection makes learning accessible, engaging, and easy to revisit.</p>
+      <p class="ragwise-book-author">Created by Bahman Abolhassani</p>
+
+      <p class="ragwise-book-description">Discover 127 influential books through beautifully illustrated, single-page infographic summaries, originally shared individually on RAGWise and now brought together in one organized collection.</p>
+
+      <p class="ragwise-book-description">Explore valuable ideas across eight areas of life, from personal growth and productivity to psychology, relationships, money, business, spirituality, and philosophy.</p>
+
+      <p class="ragwise-book-description">With vivid illustrations, concise explanations, and interactive navigation, this collection makes learning accessible, engaging, and easy to revisit.</p>
 
       <dl class="ragwise-book-stats" aria-label="Book at a glance">
         <div><dt>Book summaries</dt><dd>127</dd></div>
-        <div><dt>Full-color pages</dt><dd>143</dd></div>
+        <div><dt>Pages</dt><dd>143</dd></div>
         <div><dt>Chapters</dt><dd>8</dd></div>
       </dl>
 
@@ -40,10 +43,11 @@ image: "https://www.readandgrowwise.com/assets/books/the-visual-library-of-wisdo
            href="https://summary.readandgrowwise.com/products/the-visual-library-of-wisdom-copy?step=checkout"
            data-commerce>Buy Digital Book</a>
 
-        <p class="ragwise-book-note">Interactive PDF &middot; Instant digital download<br>Secure checkout and delivery powered by Kit</p>
+        <p class="ragwise-book-note">Interactive PDF &middot; Instant download<br>Secure checkout</p>
       </div>
     </div>
   </article>
+
   <p class="ragwise-book-tagline">127 books. 8 chapters. One visual library.</p>
 </section>
 
@@ -101,7 +105,9 @@ image: "https://www.readandgrowwise.com/assets/books/the-visual-library-of-wisdo
     box-shadow: 0 3px 10px rgba(0,0,0,.08);
   }
 
-  #ragwise-books .ragwise-book-details { min-width: 0; }
+  #ragwise-books .ragwise-book-details {
+    min-width: 0;
+  }
 
   #ragwise-books .ragwise-book-collection {
     margin: 0 0 7px;
@@ -230,17 +236,22 @@ image: "https://www.readandgrowwise.com/assets/books/the-visual-library-of-wisdo
   }
 
   @media (max-width: 700px) {
-    #ragwise-books { margin-top: 12px; }
+    #ragwise-books {
+      margin-top: 12px;
+    }
+
     #ragwise-books .ragwise-book-card {
       grid-template-columns: minmax(0, 1fr);
       gap: 22px;
       padding: 18px;
     }
+
     #ragwise-books .ragwise-book-cover {
       width: 100%;
       max-width: 320px;
       margin: auto;
     }
+
     #ragwise-books .ragwise-book-details h2 {
       font-size: 1.6rem;
     }
