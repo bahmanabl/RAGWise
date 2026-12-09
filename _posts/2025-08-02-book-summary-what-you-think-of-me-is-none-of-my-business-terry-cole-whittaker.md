@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/yY9QmJzEQ7w/mqdefault.jpg
 youtube: https://www.youtube.com/embed/yY9QmJzEQ7w
 description: "Explore Terry Cole-Whittaker’s powerful guide to self-liberation in *What You Think of Me is None of My Business*. Learn how to reclaim your power, embrace self-reliance, and break free from approval addiction."
 keywords: "What You Think of Me is None of My Business summary, Terry Cole-Whittaker, self-help book summary, personal development, approval addiction, self-empowerment, self-reliance, inner power, psychology book summary"
+amazon: "https://amzn.to/3z3Nion"
+infographic_form_id: "10304918"
+infographic_form_uid: "ddd7ae7866"
 ---
 
 <div style="display: flex; justify-content: center; margin-bottom: 20px;">
@@ -60,10 +63,3 @@ Terry says that most of the choices we make are unconscious. The focus of the bo
 <br>
 
 This book was an inspirational book that helps us be independent of other's opinions and know that other's opinions, it’s just that, their opinion. This book also empowers us to go within, instead of relying on other people, and realize that each and every one of us, deep inside ourselves have the power to change our lives for good. As Terry says – As long as that which you do is ethical, as long as you do not want to hurt, steal, or take from another person, then the lifestyle you choose has to be good.
-
-<br>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3z3Nion" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
