@@ -7,6 +7,9 @@ image: https://img.youtube.com/vi/LPgPATYpEZk/mqdefault.jpg
 youtube: https://www.youtube.com/embed/LPgPATYpEZk
 description: "Discover how to overcome procrastination and unlock your creative potential with Steven Pressfield’s 'The War of Art.' Learn how to fight Resistance, build discipline, and embrace the mindset of a true professional."
 keywords: "The War of Art summary, Steven Pressfield book, overcoming Resistance, creativity discipline, professional mindset, beating procrastination, turn pro, artist productivity"
+amazon: "https://amzn.to/3WZk8Vx"
+infographic_form_id: "10304787"
+infographic_form_uid: "e0fb10ea63"
 ---
 
 
@@ -68,17 +71,3 @@ Be aware of the excuses you make. Challenge them and push through. For example, 
 
 
 So, that’s a quick rundown of "The War of Art". It’s all about understanding that Resistance is real and finding ways to overcome it by showing up consistently, adopting a professional mindset, and persisting through the tough times. If you’re struggling with resistance and procrastination, this book might help you.
-
-
-
-<br>
-<p style="text-align: center;">
-  <a href="https://summary.readandgrowwise.com/warofart" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    Download Infographic pdf Summary
-  </a>
-</p>
-<p style="text-align: center;">
-  <a href="https://amzn.to/3WZk8Vx" target="_blank" style="color: blue; text-decoration: underline; font-size: 20px;">
-    This book on Amazon
-  </a>
-</p>
