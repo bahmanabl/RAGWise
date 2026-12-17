@@ -40,21 +40,21 @@
 </head>
 
 <body>
-  <header class="site-header" style="margin-bottom: 0;">
+  <header class="site-header">
     <div class="nav-container">
       <img src="{{ '/assets/logo.png' | relative_url }}" alt="RAGWise Logo" class="logo">
       <span class="site-title">{{ site.title }}</span>
 
-      <nav class="nav-links">
-        <a href="{{ '/' | relative_url }}">Home</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Home</a>
         <a href="{{ '/books/' | relative_url }}"{% if page.url == '/books/' %} aria-current="page"{% endif %}>Books</a>
-        <a href="{{ '/about/' | relative_url }}">About</a>
-        <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
+        <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+        <a href="{{ '/subscribe/' | relative_url }}"{% if page.url == '/subscribe/' %} aria-current="page"{% endif %}>Subscribe</a>
       </nav>
     </div>
   </header>
 
-  <main class="page-content" style="margin-top: 0; padding-top: 0;">
+  <main class="page-content">
     <div class="page-wrapper">
       <div class="content-container">
         {{ content }}
@@ -63,24 +63,30 @@
   </main>
 
   <footer class="site-footer">
-    <p class="footer-title">{{ site.title }}</p>
+    <p class="footer-title">
+      <svg viewBox="0 0 128 128" fill="currentColor" aria-hidden="true">
+        <path d="M44 26a20 20 0 1 0 40 0a20 20 0 1 0 -40 0Z"/>
+        <path d="M5 34Q37 36 60 60V120Q44 110 26 107Q8 104 7 86Z"/>
+        <path d="M123 34Q91 36 68 60V120Q84 110 102 107Q120 104 121 86Z"/>
+      </svg>
+      {{ site.title }}
+    </p>
     <p class="footer-tagline">Read and Grow Wise</p>
 
     <nav class="footer-links" aria-label="Footer navigation">
       <a href="{{ '/books/' | relative_url }}"{% if page.url == '/books/' %} aria-current="page"{% endif %}>Books</a>
-      <a href="{{ '/about/' | relative_url }}">About</a>
-      <a href="{{ '/subscribe/' | relative_url }}">Subscribe</a>
+      <a href="{{ '/about/' | relative_url }}"{% if page.url == '/about/' %} aria-current="page"{% endif %}>About</a>
+      <a href="{{ '/subscribe/' | relative_url }}"{% if page.url == '/subscribe/' %} aria-current="page"{% endif %}>Subscribe</a>
 
       <!-- Social media icons -->
-      <span style="display:inline-flex; align-items:center; gap:12px; vertical-align:middle;">
+      <span class="footer-social">
 
         <!-- YouTube -->
         <a href="https://www.youtube.com/@RAGWise"
            target="_blank"
            rel="noopener noreferrer"
            aria-label="YouTube"
-           title="YouTube"
-           style="display:inline-flex; align-items:center;">
+           title="YouTube">
           <svg xmlns="http://www.w3.org/2000/svg"
                width="18"
                height="18"
@@ -101,8 +107,7 @@
            target="_blank"
            rel="noopener noreferrer"
            aria-label="Instagram"
-           title="Instagram"
-           style="display:inline-flex; align-items:center;">
+           title="Instagram">
           <svg xmlns="http://www.w3.org/2000/svg"
                width="18"
                height="18"

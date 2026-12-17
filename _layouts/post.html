@@ -7,20 +7,12 @@ This layout inherits all HTML from `default.html`.
 We just override the `{{ content }}` block with a title + styled wrapper.
 {% endcomment %}
 
-<h1 id="book-summary-title" style="text-align: center; font-size: 2em; margin-bottom: 1em;">
+<h1 id="book-summary-title">
   {{ page.title }}
 </h1>
 
-<div id="book-summary-content" style="
-  background-color: white;
-  padding: 20px;
-  border-radius: 16px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  margin: 0 auto 20px auto;
-  width: 100%;
-  box-sizing: border-box;
-">
-  {{ content }}
+<div id="book-summary-content" class="panel reading-panel">
+  {{ content | replace: '<p><br /></p>', '' }}
   {% include amazon.html %}
 </div>
 
