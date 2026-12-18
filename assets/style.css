@@ -433,6 +433,16 @@ a { text-decoration: none; }
   line-height: 1.5;
 }
 
+#ragwise-infographic {
+  scroll-margin-top: calc(var(--infographic-header-height, 75px) + 12px);
+}
+
+/* Provide only the extra scroll distance the infographic deep link needs. */
+body.infographic-anchor-active::after {
+  content: "";
+  flex: 0 0 var(--infographic-scroll-room, 0px);
+}
+
 #ragwise-infographic .formkit-form[data-uid] {
   max-width: var(--reading-width);
   margin-top: var(--section-gap);
@@ -673,6 +683,9 @@ a { text-decoration: none; }
 }
 
 @media (max-width: 600px) {
+  #ragwise-infographic {
+    scroll-margin-top: calc(var(--infographic-header-height, 103px) + 12px);
+  }
   .nav-container { flex-wrap: wrap; justify-content: center; gap: 4px 9px; padding: 10px 16px 4px; }
   .site-title { margin: 0; }
   .nav-links { flex: 0 0 100%; flex-wrap: wrap; justify-content: center; gap: clamp(15px, 6vw, 26px); }
